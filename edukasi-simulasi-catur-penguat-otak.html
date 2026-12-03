@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Primary Meta Tags & SEO Optimal -->
+    <title>CaturCerdas: Apa Itu Catur, Simulasi Catur Interaktif & Catur sebagai Penguat Otak</title>
+    <meta name="title" content="CaturCerdas: Apa Itu Catur, Simulasi Catur Interaktif & Catur sebagai Penguat Otak">
+    <meta name="description" content="Pelajari apa itu catur dari dasar, mainkan simulasi catur interaktif melawan AI cerdas & teka-teki taktik, serta pahami bukti ilmiah catur sebagai penguat otak dan neuroplastisitas.">
+    <meta name="keywords" content="apa itu catur, simulasi catur, main catur online, catur penguat otak, manfaat catur bagi otak, belajar catur pemula, taktik catur, chess.js indonesia, Ariel Usman">
+    <meta name="author" content="Ariel Usman (@arielrcun)">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="language" content="Indonesian">
+    <meta name="theme-color" content="#0284c7">
+    <link rel="canonical" href="https://caturcerdas.id/edukasi-simulasi-catur-penguat-otak.html">
+
+    <!-- Favicon SVG Data URI -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230284c7'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='38' fill='white'%3E%E2%99%9E%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://caturcerdas.id/edukasi-simulasi-catur-penguat-otak.html">
+    <meta property="og:title" content="CaturCerdas: Apa Itu Catur, Simulasi Catur & Penguat Otak">
+    <meta property="og:description" content="Platform interaktif belajar aturan catur, simulasi papan catur AI, dan panduan ilmiah bagaimana catur melatih kecerdasan otak.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="CaturCerdas">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://caturcerdas.id/edukasi-simulasi-catur-penguat-otak.html">
+    <meta name="twitter:title" content="CaturCerdas: Apa Itu Catur, Simulasi Catur & Penguat Otak">
+    <meta name="twitter:description" content="Pelajari dasar catur, uji strategi di simulasi catur AI interaktif, dan tingkatkan fungsi kognitif otak Anda.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- JSON-LD Structured Data (SEO Rich Results: Article + SoftwareApplication) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Apa Itu Catur, Simulasi Catur Interaktif, dan Catur sebagai Penguat Otak",
+          "description": "Panduan komprehensif mengenai sejarah dan aturan dasar catur, simulasi catur interaktif berbasis web, serta dampak positif bermain catur terhadap neuroplastisitas dan daya ingat otak.",
+          "image": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=1200&q=80",
+          "author": {
+            "@type": "Person",
+            "name": "Ariel Usman",
+            "url": "https://instagram.com/arielrcun"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "CaturCerdas",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=400&q=80"
+            }
+          },
+          "datePublished": "2026-01-15",
+          "dateModified": "2026-12-04",
+          "inLanguage": "id-ID"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Simulasi Catur Interaktif CaturCerdas",
+          "operatingSystem": "Android, iOS, iPadOS, Windows, Linux, macOS",
+          "applicationCategory": "EducationalApplication, GameApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "IDR"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Ariel Usman"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Chess.js Library (Untuk aturan catur legal, deteksi skakmat, & validasi langkah akurat) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        /* Custom Glassmorphism & Board Enhancements */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+        }
+
+        .glass-hero {
+            background: rgba(255, 255, 255, 0.68);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 20px 45px -15px rgba(2, 132, 199, 0.14);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.9);
+        }
+
+        /* Papan Catur Responsif & Sentuh Optimal */
+        .chess-square {
+            aspect-ratio: 1 / 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            transition: background-color 0.15s ease, transform 0.1s ease;
+        }
+
+        .chess-piece {
+            font-size: clamp(1.5rem, 5.2vw, 2.75rem);
+            line-height: 1;
+            cursor: pointer;
+            transition: transform 0.15s cubic-bezier(0.22, 1, 0.36, 1);
+            filter: drop-shadow(0 2px 3px rgba(15, 23, 42, 0.25));
+        }
+
+        .chess-square:hover .chess-piece {
+            transform: scale(1.08);
+        }
+
+        /* Indikator langkah legal */
+        .legal-dot::after {
+            content: '';
+            width: 28%;
+            height: 28%;
+            border-radius: 9999px;
+            background-color: rgba(16, 185, 129, 0.72);
+            box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.65);
+            pointer-events: none;
+        }
+
+        .legal-capture::after {
+            content: '';
+            position: absolute;
+            inset: 8%;
+            border-radius: 9999px;
+            border: 3.5px solid rgba(244, 63, 94, 0.82);
+            pointer-events: none;
+        }
+
+        /* Animasi blob latar belakang cerah */
+        @keyframes floatSlow {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(18px, -16px) scale(1.04); }
+        }
+        .animate-blob {
+            animation: floatSlow 9s ease-in-out infinite;
+        }
+        .animation-delay-2000 {
+            animation-delay: 2s;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-sky-50 via-white to-emerald-50/60 text-slate-800 antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- Decorative Bright Ambient Blobs -->
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-sky-200/50 rounded-full mix-blend-multiply filter blur-3xl animate-blob"></div>
+        <div class="absolute top-32 -right-24 w-96 h-96 bg-emerald-200/50 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-10 left-1/3 w-80 h-80 bg-amber-100/60 rounded-full mix-blend-multiply filter blur-3xl"></div>
+    </div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="sticky top-0 z-40 glass-nav transition-all duration-300" aria-label="Navigasi Utama">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Nama Project di Kiri -->
+                <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-sky-600 to-emerald-500 text-white flex items-center justify-center shadow-md shadow-sky-500/25 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-chess-knight text-xl sm:text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight bg-gradient-to-r from-sky-700 to-emerald-600 bg-clip-text text-transparent">
+                            CaturCerdas
+                        </span>
+                        <span class="hidden sm:block text-[11px] font-medium text-slate-500 -mt-1">Edukasi • Simulasi • Kognitif</span>
+                    </div>
+                </a>
+
+                <!-- Menu Kanan Berurut (Desktop & Tablet) -->
+                <div class="hidden md:flex items-center gap-1 lg:gap-2">
+                    <a href="#apa-itu-catur" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-sky-600 hover:bg-sky-50 transition-colors">
+                        Apa Itu Catur
+                    </a>
+                    <a href="#simulasi-catur" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-sky-600 hover:bg-sky-50 transition-colors">
+                        Simulasi Catur
+                    </a>
+                    <a href="#penguat-otak" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-sky-600 hover:bg-sky-50 transition-colors">
+                        Penguat Otak
+                    </a>
+                    <button onclick="openResourceModal()" class="ml-2 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white bg-gradient-to-r from-sky-600 to-emerald-600 hover:from-sky-700 hover:to-emerald-700 shadow-md shadow-sky-500/25 active:scale-95 transition-all cursor-pointer">
+                        <i class="fa-solid fa-cloud-arrow-down"></i>
+                        <span>Unduh Kode Resource</span>
+                    </button>
+                </div>
+
+                <!-- Tombol Hamburger Mobile -->
+                <div class="flex items-center gap-2 md:hidden">
+                    <button onclick="openResourceModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-sky-600 to-emerald-600 shadow-sm active:scale-95">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Resource</span>
+                    </button>
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200/80 bg-white/95 backdrop-blur-lg px-4 pt-3 pb-4 space-y-1.5 shadow-lg">
+            <a href="#apa-itu-catur" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50 hover:text-sky-700">
+                <i class="fa-solid fa-book-open w-5 text-sky-600"></i> Apa Itu Catur
+            </a>
+            <a href="#simulasi-catur" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50 hover:text-sky-700">
+                <i class="fa-solid fa-chess-board w-5 text-emerald-600"></i> Simulasi Catur
+            </a>
+            <a href="#penguat-otak" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50 hover:text-sky-700">
+                <i class="fa-solid fa-brain w-5 text-amber-500"></i> Catur sebagai Penguat Otak
+            </a>
+            <button onclick="openResourceModal()" class="w-full mt-2 flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-bold text-white bg-gradient-to-r from-sky-600 to-emerald-600 shadow-md">
+                <i class="fa-solid fa-code"></i> Unduh Kode Resource
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION (GLASSMORPHISM) ==================== -->
+    <header class="relative pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 lg:pb-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="glass-hero rounded-3xl p-6 sm:p-10 lg:p-12 relative overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                    <!-- Kolom Teks Hero -->
+                    <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100/90 border border-sky-200 text-sky-800 text-xs sm:text-sm font-semibold">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                            <span>Platform Edukasi & Latihan Kognitif Interaktif</span>
+                        </div>
+
+                        <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-slate-900 leading-tight tracking-tight">
+                            Kuasai Strategi <span class="bg-gradient-to-r from-sky-600 via-teal-600 to-emerald-600 bg-clip-text text-transparent">Permainan Catur</span> & Pertajam Daya Pikir Otak Anda
+                        </h1>
+
+                        <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+                            Pelajari filosofi dan aturan dasar catur secara visual, uji taktik Anda langsung pada papan simulasi interaktif melawan AI cerdas, dan temukan bagaimana 64 petak catur melatih neuroplastisitas otak.
+                        </p>
+
+                        <!-- Tombol Aksi Utama & Tombol Monetisasi Resource -->
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+                            <a href="#simulasi-catur" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl font-bold text-white bg-sky-600 hover:bg-sky-700 shadow-lg shadow-sky-600/25 transition-all active:scale-95">
+                                <i class="fa-solid fa-play"></i>
+                                <span>Mulai Simulasi Catur</span>
+                            </a>
+
+                            <button onclick="openResourceModal()" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl font-bold text-slate-800 bg-white hover:bg-amber-50 border-2 border-amber-400/80 shadow-md hover:shadow-lg transition-all active:scale-95 cursor-pointer">
+                                <i class="fa-solid fa-file-code text-amber-500"></i>
+                                <span>Unduh Kode Resource</span>
+                            </button>
+                        </div>
+
+                        <!-- Statistik Ringkas -->
+                        <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-4 border-t border-slate-200/70">
+                            <div>
+                                <p class="font-display font-extrabold text-xl sm:text-2xl text-sky-700">64 Petak</p>
+                                <p class="text-xs sm:text-sm text-slate-500">Medan Strategi Logis</p>
+                            </div>
+                            <div>
+                                <p class="font-display font-extrabold text-xl sm:text-2xl text-emerald-600">10<sup>120</sup></p>
+                                <p class="text-xs sm:text-sm text-slate-500">Kemungkinan Langkah</p>
+                            </div>
+                            <div>
+                                <p class="font-display font-extrabold text-xl sm:text-2xl text-amber-600">+2 Hemisfer</p>
+                                <p class="text-xs sm:text-sm text-slate-500">Aktivasi Otak Kiri & Kanan</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Visual Hero -->
+                    <div class="lg:col-span-5">
+                        <div class="relative rounded-2xl overflow-hidden shadow-xl border-4 border-white/90 group">
+                            <img
+                                src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=900&q=85"
+                                alt="Bidak Catur Klasik di Atas Papan Strategi"
+                                onerror="this.onerror=null;this.src='https://placehold.co/800x600/e0f2fe/0369a1?text=Simulasi+Catur+Cerdas';"
+                                class="w-full h-64 sm:h-80 lg:h-96 object-cover group-hover:scale-105 transition-transform duration-500"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-slate-900/20 to-transparent flex flex-col justify-end p-5 text-white">
+                                <span class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-1">Gimnasium Pikiran</span>
+                                <p class="font-display font-bold text-base sm:text-lg leading-snug">
+                                    "Catur adalah batu ujian bagi kecerdasan manusia." — Johann Wolfgang von Goethe
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT + SIDEBAR LAYOUT ==================== -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- KOLOM KONTEN UTAMA (8 Kolom di Desktop) -->
+            <div class="lg:col-span-8 space-y-14">
+
+                <!-- ==================== SECTION 1: APA ITU CATUR ==================== -->
+                <section id="apa-itu-catur" class="scroll-mt-24 space-y-6">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-sm">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-chess-queen text-lg"></i>
+                            </span>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Bagian 01 • Pengenalan Dasar</span>
+                                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">Apa Itu Catur?</h2>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4 text-slate-600 leading-relaxed text-sm sm:text-base">
+                            <p>
+                                <strong class="text-slate-800">Catur</strong> adalah permainan papan strategi abstrak dua pemain yang dimainkan di atas papan persegi berukuran <strong class="text-sky-700">8×8 (total 64 petak)</strong> dengan warna terang dan gelap yang berselang-seling. Berakar dari permainan kuno India bernama <em>Chaturanga</em> pada abad ke-6 Masehi, catur berevolusi melalui Persia (<em>Shatranj</em>) hingga menjadi olahraga pikiran standar internasional di bawah naungan FIDE.
+                            </p>
+                            <p>
+                                Setiap pemain memulai permainan dengan <strong class="text-slate-800">16 bidak</strong> (Putih dan Hitam): 1 Raja, 1 Menteri (Ratu), 2 Benteng, 2 Gajah, 2 Kuda, dan 8 Pion. Tujuan utama permainan ini adalah melancarkan serangan terkoordinasi untuk menjebak Raja lawan hingga tidak memiliki petak pelarian yang sah—kondisi yang disebut <strong class="text-emerald-700">Skakmat (Checkmate)</strong>.
+                            </p>
+                        </div>
+
+                        <!-- Kartu Interaktif 6 Perwira Catur -->
+                        <div class="mt-7">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                <h3 class="font-display font-bold text-base sm:text-lg text-slate-800">
+                                    Kenali 6 Bidak & Nilai Poinnya (Klik untuk Detail):
+                                </h3>
+                                <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">Tap / Klik Kartu</span>
+                            </div>
+
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3" id="pieces-grid">
+                                <!-- Diisi dinamis oleh JS agar interaktif -->
+                            </div>
+
+                            <!-- Kotak Detail Perwira Terpilih -->
+                            <div id="piece-detail-box" class="mt-4 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-sky-50 to-emerald-50 border border-sky-200/80 transition-all">
+                                <div class="flex items-start gap-4">
+                                    <div id="piece-detail-icon" class="w-12 h-12 rounded-2xl bg-white shadow-sm flex items-center justify-center text-3xl text-sky-700 shrink-0">
+                                        ♚
+                                    </div>
+                                    <div>
+                                        <div class="flex flex-wrap items-center gap-2">
+                                            <h4 id="piece-detail-name" class="font-display font-bold text-slate-900 text-base sm:text-lg">Raja (King)</h4>
+                                            <span id="piece-detail-points" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">Nilai: Tak Terhingga (∞)</span>
+                                        </div>
+                                        <p id="piece-detail-desc" class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                                            Bidak terpenting dalam catur. Dapat melangkah 1 petak ke segala arah (horizontal, vertikal, diagonal). Jika Raja terkena skak dan tidak bisa menghindar, permainan berakhir Skakmat.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== SECTION 2: SIMULASI CATUR INTERAKTIF ==================== -->
+                <section id="simulasi-catur" class="scroll-mt-24 space-y-6">
+                    <div class="glass-card rounded-3xl p-5 sm:p-8 shadow-md border-sky-200/70">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                            <div class="flex items-center gap-3">
+                                <span class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold">
+                                    <i class="fa-solid fa-chess-board text-lg"></i>
+                                </span>
+                                <div>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Bagian 02 • Laboratorium Praktik</span>
+                                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">Simulasi Catur Interaktif</h2>
+                                </div>
+                            </div>
+
+                            <!-- Mode Selector -->
+                            <div class="flex flex-wrap gap-2">
+                                <select id="game-mode" aria-label="Pilih Mode Permainan" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-sky-50 text-sky-900 border border-sky-200 focus:outline-none focus:ring-2 focus:ring-sky-500 cursor-pointer">
+                                    <option value="ai-easy">🤖 Lawan Bot AI (Pemula)</option>
+                                    <option value="ai-medium">🧠 Lawan Bot AI (Taktis)</option>
+                                    <option value="pvp">👥 2 Pemain (Lokal)</option>
+                                    <option value="puzzle">⚡ Puzzle Skakmat 1 Langkah</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Banner Info Puzzle (Muncul hanya saat mode Puzzle aktif) -->
+                        <div id="puzzle-banner" class="hidden mb-4 p-4 rounded-2xl bg-amber-50 border border-amber-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-amber-700"><i class="fa-solid fa-bolt"></i> Tantangan Taktik Harian</span>
+                                <p id="puzzle-prompt" class="text-sm font-semibold text-slate-800 mt-0.5">Giliran Putih: Temukan langkah Skakmat dalam 1 langkah!</p>
+                            </div>
+                            <button onclick="nextPuzzle()" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold shadow-sm shrink-0 cursor-pointer">
+                                Puzzle Berikutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+
+                        <!-- Area Papan + Panel Kontrol -->
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                            <!-- Papan Catur 8x8 -->
+                            <div class="md:col-span-7 flex flex-col items-center">
+                                <!-- Indikator Pemain Atas -->
+                                <div class="w-full max-w-[440px] flex items-center justify-between mb-2 px-1">
+                                    <div class="flex items-center gap-2">
+                                        <span id="top-player-badge" class="w-3 h-3 rounded-full bg-slate-800"></span>
+                                        <span id="top-player-label" class="text-xs sm:text-sm font-bold text-slate-700">Hitam (Bot AI)</span>
+                                    </div>
+                                    <div id="captured-by-black" class="text-sm text-slate-600 tracking-tight min-h-[20px]"></div>
+                                </div>
+
+                                <!-- Grid Papan -->
+                                <div class="w-full max-w-[440px] p-2 sm:p-2.5 rounded-2xl bg-slate-800 shadow-xl">
+                                    <div id="chessboard" class="grid grid-cols-8 rounded-xl overflow-hidden border border-slate-700" role="grid" aria-label="Papan Simulasi Catur 8 kali 8">
+                                        <!-- 64 Kotak Dirender via JavaScript -->
+                                    </div>
+                                </div>
+
+                                <!-- Indikator Pemain Bawah -->
+                                <div class="w-full max-w-[440px] flex items-center justify-between mt-2 px-1">
+                                    <div class="flex items-center gap-2">
+                                        <span id="bottom-player-badge" class="w-3 h-3 rounded-full bg-white border border-slate-400"></span>
+                                        <span id="bottom-player-label" class="text-xs sm:text-sm font-bold text-slate-700">Putih (Anda)</span>
+                                    </div>
+                                    <div id="captured-by-white" class="text-sm text-slate-600 tracking-tight min-h-[20px]"></div>
+                                </div>
+                            </div>
+
+                            <!-- Status, Tombol Kontrol & Notasi Langkah -->
+                            <div class="md:col-span-5 space-y-4">
+                                <!-- Kartu Status Permainan -->
+                                <div id="game-status-card" class="p-4 rounded-2xl bg-sky-50 border border-sky-200">
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Status Papan</span>
+                                        <span id="turn-pill" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-white text-slate-800 shadow-xs border border-slate-200">
+                                            Giliran Putih
+                                        </span>
+                                    </div>
+                                    <p id="game-status-text" class="mt-2 text-sm font-semibold text-slate-800">
+                                        Klik bidak Putih untuk melihat titik langkah yang sah.
+                                    </p>
+                                </div>
+
+                                <!-- Tombol Kontrol Simulasi -->
+                                <div class="grid grid-cols-3 gap-2">
+                                    <button onclick="resetGame()" class="flex flex-col items-center justify-center gap-1 p-2.5 rounded-xl bg-white hover:bg-rose-50 text-slate-700 hover:text-rose-600 border border-slate-200 text-xs font-bold transition-colors cursor-pointer">
+                                        <i class="fa-solid fa-rotate-right text-sm"></i>
+                                        <span>Reset</span>
+                                    </button>
+                                    <button onclick="undoMove()" class="flex flex-col items-center justify-center gap-1 p-2.5 rounded-xl bg-white hover:bg-amber-50 text-slate-700 hover:text-amber-600 border border-slate-200 text-xs font-bold transition-colors cursor-pointer">
+                                        <i class="fa-solid fa-rotate-left text-sm"></i>
+                                        <span>Undo</span>
+                                    </button>
+                                    <button onclick="flipBoard()" class="flex flex-col items-center justify-center gap-1 p-2.5 rounded-xl bg-white hover:bg-sky-50 text-slate-700 hover:text-sky-600 border border-slate-200 text-xs font-bold transition-colors cursor-pointer">
+                                        <i class="fa-solid fa-repeat text-sm"></i>
+                                        <span>Balik Papan</span>
+                                    </button>
+                                </div>
+
+                                <!-- Riwayat Langkah (Notasi Aljabar SAN) -->
+                                <div class="rounded-2xl bg-slate-50 border border-slate-200/90 p-3.5">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-xs font-bold text-slate-600 uppercase tracking-wider">
+                                            <i class="fa-solid fa-list-ol mr-1 text-sky-600"></i> Notasi Langkah (PGN)
+                                        </span>
+                                        <span id="move-count" class="text-[11px] font-semibold text-slate-400">0 Langkah</span>
+                                    </div>
+                                    <div id="move-history" class="h-36 overflow-y-auto text-xs font-mono bg-white rounded-xl p-2.5 border border-slate-200/70 space-y-1 text-slate-700">
+                                        <p class="text-slate-400 italic font-sans">Belum ada langkah dimainkan...</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== SECTION 3: CATUR SEBAGAI PENGUAT OTAK ==================== -->
+                <section id="penguat-otak" class="scroll-mt-24 space-y-6">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-sm">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-brain text-lg"></i>
+                            </span>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Bagian 03 • Sains Kognitif & Neuroplastisitas</span>
+                                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">Catur sebagai Penguat Otak</h2>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                            Penelitian neurosains modern menggunakan pemindaian fMRI menunjukkan bahwa bermain catur secara rutin mengaktifkan kedua belah otak secara bersamaan—otak kiri untuk analisis logis dan urutan kalkulasi, serta otak kanan untuk pengenalan pola spasial dan kreativitas strategis.
+                        </p>
+
+                        <!-- 4 Pilar Manfaat Kognitif -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                            <div class="p-5 rounded-2xl bg-sky-50/80 border border-sky-100 hover:shadow-md transition-shadow">
+                                <div class="w-9 h-9 rounded-xl bg-sky-600 text-white flex items-center justify-center mb-3">
+                                    <i class="fa-solid fa-network-wired"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-slate-900 text-base mb-1">1. Merangsang Pertumbuhan Dendrit</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                    Tantangan pemecahan masalah kompleks merangsang sel saraf menumbuhkan cabang dendrit baru, mempercepat transmisi sinyal antar-neuron.
+                                </p>
+                            </div>
+
+                            <div class="p-5 rounded-2xl bg-emerald-50/80 border border-emerald-100 hover:shadow-md transition-shadow">
+                                <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-3">
+                                    <i class="fa-solid fa-memory"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-slate-900 text-base mb-1">2. Memperkuat Memori Kerja</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                    Menghafal pola pembukaan, variasi taktik, dan memvisualisasikan posisi 3–5 langkah ke depan melatih <em>working memory</em> secara intensif.
+                                </p>
+                            </div>
+
+                            <div class="p-5 rounded-2xl bg-amber-50/80 border border-amber-100 hover:shadow-md transition-shadow">
+                                <div class="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center mb-3">
+                                    <i class="fa-solid fa-bullseye"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-slate-900 text-base mb-1">3. Melatih Prefrontal Cortex</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                    Bagian otak yang mengatur perencanaan, pengendalian impuls, dan pengambilan keputusan rasional di bawah tekanan waktu menjadi jauh lebih terlatih.
+                                </p>
+                            </div>
+
+                            <div class="p-5 rounded-2xl bg-indigo-50/80 border border-indigo-100 hover:shadow-md transition-shadow">
+                                <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center mb-3">
+                                    <i class="fa-solid fa-shield-heart"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-slate-900 text-base mb-1">4. Cadangan Kognitif Jangka Panjang</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                    Studi dalam <em>New England Journal of Medicine</em> mencatat aktivitas permainan papan seperti catur membantu menjaga ketajaman mental hingga usia lanjut.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Mini Lab Kognitif: Tes Memori Koordinat Papan Catur -->
+                        <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-slate-900 to-sky-950 text-white shadow-lg">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <div>
+                                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-1.5">
+                                        <i class="fa-solid fa-dumbbell mr-1"></i> Mini Gimnasium Otak
+                                    </span>
+                                    <h3 class="font-display font-bold text-lg sm:text-xl">Latihan Visi Spasial: Tebak Warna Petak!</h3>
+                                    <p class="text-xs sm:text-sm text-slate-300 mt-1">
+                                        Grandmaster catur mengenali warna setiap koordinat (misal <strong>e4</strong> atau <strong>c6</strong>) tanpa melihat papan. Uji kecepatan otak kanan Anda!
+                                    </p>
+                                </div>
+                                <div class="text-right shrink-0">
+                                    <span class="text-xs text-slate-400 block">Skor Anda</span>
+                                    <span id="vision-score" class="font-display font-extrabold text-2xl text-amber-400">0 / 0</span>
+                                </div>
+                            </div>
+
+                            <div class="mt-5 flex flex-col sm:flex-row items-center justify-between gap-4 bg-white/10 rounded-2xl p-4 backdrop-blur-xs">
+                                <div class="text-center sm:text-left">
+                                    <span class="text-xs text-sky-200 block">Koordinat Target:</span>
+                                    <span id="vision-coord" class="font-display font-extrabold text-3xl sm:text-4xl tracking-wider text-white">e4</span>
+                                </div>
+
+                                <div class="flex items-center gap-3 w-full sm:w-auto">
+                                    <button onclick="checkSquareColor('light')" class="flex-1 sm:flex-initial px-5 py-3 rounded-xl bg-amber-100 hover:bg-white text-slate-900 font-bold text-sm shadow-sm transition-transform active:scale-95 cursor-pointer">
+                                        ⬜ Petak Terang
+                                    </button>
+                                    <button onclick="checkSquareColor('dark')" class="flex-1 sm:flex-initial px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-sm transition-transform active:scale-95 cursor-pointer">
+                                        ⬛ Petak Gelap
+                                    </button>
+                                </div>
+                            </div>
+                            <p id="vision-feedback" class="text-xs text-sky-200 mt-2.5 min-h-[18px]">
+                                Tip: Petak a1 selalu berwarna gelap (hitam).
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ==================== SIDEBAR: HAL TERKAIT YANG BISA DIBUKA ==================== -->
+            <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24" aria-label="Sidebar Hal Terkait">
+                <div class="glass-card rounded-3xl p-5 sm:p-6 shadow-sm">
+                    <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-200/80">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-8 h-8 rounded-lg bg-sky-100 text-sky-600 flex items-center justify-center">
+                                <i class="fa-solid fa-folder-open text-sm"></i>
+                            </span>
+                            <h2 class="font-display font-extrabold text-lg text-slate-900">Hal Terkait & Referensi</h2>
+                        </div>
+                        <span class="text-[11px] font-semibold text-sky-700 bg-sky-50 px-2 py-0.5 rounded-md">Klik untuk Buka</span>
+                    </div>
+
+                    <p class="text-xs text-slate-500 mb-4">
+                        Jelajahi istilah penting, strategi pembukaan, serta aturan khusus catur di bawah ini:
+                    </p>
+
+                    <!-- Accordion / Panel Interaktif yang Bisa Dibuka-Tutup -->
+                    <div class="space-y-2.5" id="sidebar-accordion">
+
+                        <!-- Item 1 -->
+                        <div class="rounded-2xl border border-slate-200/90 bg-white overflow-hidden">
+                            <button type="button" onclick="toggleAccordion('acc-1')" class="w-full flex items-center justify-between p-3.5 text-left hover:bg-sky-50/70 transition-colors cursor-pointer">
+                                <span class="font-bold text-xs sm:text-sm text-slate-800 flex items-center gap-2">
+                                    <i class="fa-solid fa-chess-rook text-sky-600"></i> Aturan Khusus: Rokade (Castling)
+                                </span>
+                                <i id="icon-acc-1" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div id="acc-1" class="hidden px-3.5 pb-3.5 pt-1 text-xs text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/50">
+                                Satu-satunya langkah di mana Raja dan Benteng bergerak bersamaan dalam satu giliran. Raja bergeser 2 petak ke arah Benteng, dan Benteng melompati Raja. Syarat: Raja dan Benteng belum pernah bergerak, tidak ada bidak di antaranya, dan Raja tidak sedang dalam posisi Skak.
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="rounded-2xl border border-slate-200/90 bg-white overflow-hidden">
+                            <button type="button" onclick="toggleAccordion('acc-2')" class="w-full flex items-center justify-between p-3.5 text-left hover:bg-sky-50/70 transition-colors cursor-pointer">
+                                <span class="font-bold text-xs sm:text-sm text-slate-800 flex items-center gap-2">
+                                    <i class="fa-solid fa-bolt text-amber-500"></i> Taktik Mematikan: Fork & Pin
+                                </span>
+                                <i id="icon-acc-2" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div id="acc-2" class="hidden px-3.5 pb-3.5 pt-1 text-xs text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/50">
+                                <strong>Fork (Garpu):</strong> Satu bidak (sering kali Kuda atau Pion) menyerang dua atau lebih perwira lawan secara bersamaan.<br>
+                                <strong>Pin (Paku):</strong> Menyerang bidak lawan yang tidak bisa berpindah karena di belakangnya terdapat bidak bernilai lebih tinggi seperti Raja atau Menteri.
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="rounded-2xl border border-slate-200/90 bg-white overflow-hidden">
+                            <button type="button" onclick="toggleAccordion('acc-3')" class="w-full flex items-center justify-between p-3.5 text-left hover:bg-sky-50/70 transition-colors cursor-pointer">
+                                <span class="font-bold text-xs sm:text-sm text-slate-800 flex items-center gap-2">
+                                    <i class="fa-solid fa-compass text-emerald-600"></i> 3 Pembukaan Populer Pemula
+                                </span>
+                                <i id="icon-acc-3" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div id="acc-3" class="hidden px-3.5 pb-3.5 pt-1 text-xs text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/50 space-y-1.5">
+                                <p><strong>1. Italian Game (1.e4 e5 2.Nf3 Nc6 3.Bc4):</strong> Cepat mengembangkan perwira ke pusat dan mengincar petak lemah f7.</p>
+                                <p><strong>2. Ruy Lopez (3.Bb5):</strong> Pembukaan klasik yang menekan kuda penjaga pusat lawan.</p>
+                                <p><strong>3. Sicilian Defense (1.e4 c5):</strong> Pertahanan agresif favorit juara dunia untuk membalas 1.e4.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div class="rounded-2xl border border-slate-200/90 bg-white overflow-hidden">
+                            <button type="button" onclick="toggleAccordion('acc-4')" class="w-full flex items-center justify-between p-3.5 text-left hover:bg-sky-50/70 transition-colors cursor-pointer">
+                                <span class="font-bold text-xs sm:text-sm text-slate-800 flex items-center gap-2">
+                                    <i class="fa-solid fa-crown text-indigo-600"></i> Promosi Pion & En Passant
+                                </span>
+                                <i id="icon-acc-4" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div id="acc-4" class="hidden px-3.5 pb-3.5 pt-1 text-xs text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/50">
+                                <strong>Promosi:</strong> Pion yang berhasil mencapai baris ke-8 wajib dipromosikan menjadi Menteri, Benteng, Gajah, atau Kuda.<br>
+                                <strong>En Passant:</strong> Tangkapan khusus pion sesaat setelah pion lawan melangkah 2 petak dari posisi awal melewati petak yang diawasi pion Anda.
+                            </div>
+                        </div>
+
+                        <!-- Item 5 -->
+                        <div class="rounded-2xl border border-slate-200/90 bg-white overflow-hidden">
+                            <button type="button" onclick="toggleAccordion('acc-5')" class="w-full flex items-center justify-between p-3.5 text-left hover:bg-sky-50/70 transition-colors cursor-pointer">
+                                <span class="font-bold text-xs sm:text-sm text-slate-800 flex items-center gap-2">
+                                    <i class="fa-solid fa-handshake text-teal-600"></i> Kondisi Permainan Seri (Remis)
+                                </span>
+                                <i id="icon-acc-5" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div id="acc-5" class="hidden px-3.5 pb-3.5 pt-1 text-xs text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/50">
+                                Permainan berakhir imbang (seri) apabila terjadi <em>Stalemate</em> (giliran jalan namun tidak ada langkah sah dan Raja tidak diskak), pengulangan posisi 3 kali berturut-turut, aturan 50 langkah tanpa gerakan pion/tangkapan, atau materi tidak cukup untuk skakmat.
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Kartu Ajak Dukung / Download Source Code di Sidebar -->
+                    <div class="mt-6 p-4 rounded-2xl bg-gradient-to-br from-sky-600 to-emerald-600 text-white shadow-md">
+                        <h3 class="font-display font-bold text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-laptop-code"></i> Ingin Source Code Web Ini?
+                        </h3>
+                        <p class="text-xs text-sky-50 mt-1 leading-relaxed">
+                            Dapatkan file lengkap HTML5, Tailwind CSS, dan logika Simulasi Catur JS untuk belajar atau dikembangkan kembali.
+                        </p>
+                        <button onclick="openResourceModal()" class="mt-3 w-full py-2.5 px-4 rounded-xl bg-white text-sky-800 hover:bg-amber-50 font-bold text-xs shadow-sm transition-all active:scale-95 cursor-pointer">
+                            <i class="fa-solid fa-download mr-1"></i> Unduh Kode Resource
+                        </button>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-white/90 border-t border-slate-200/90 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-sky-600 to-emerald-500 text-white flex items-center justify-center text-sm">
+                        <i class="fa-solid fa-chess-knight"></i>
+                    </div>
+                    <p class="text-sm font-semibold text-slate-700">
+                        Oleh <span class="text-slate-900 font-bold">Ariel Usman</span> Copyright 2026
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <a href="https://instagram.com/arielrcun" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 text-white text-xs sm:text-sm font-bold shadow-sm hover:opacity-95 transition-opacity">
+                        <i class="fa-brands fa-instagram text-base"></i>
+                        <span>@arielrcun</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL MONETISASI (UNDUH KODE RESOURCE) ==================== -->
+    <div id="resource-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm transition-opacity" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-100 relative transform transition-all">
+            <!-- Tombol Tutup Modal -->
+            <button onclick="closeResourceModal()" aria-label="Tutup Modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Header Modal -->
+            <div class="text-center">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-sky-500 to-emerald-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-sky-500/25 mb-4">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3 id="modal-title" class="font-display font-extrabold text-xl sm:text-2xl text-slate-900">
+                    Unduh Kode Resource
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                    Dukung pengembangan konten edukasi terbuka oleh <strong class="text-slate-800">Ariel Usman</strong> melalui donasi sukarela di bawah ini, atau lanjutkan mengunduh secara gratis sebagai tamu.
+                </p>
+            </div>
+
+            <!-- Tautan Pembayaran Resmi -->
+            <div class="mt-6 space-y-3">
+                <!-- 1. Internasional: PayPal -->
+                <a href="https://paypal.me/arielrcu" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3.5 rounded-2xl bg-[#0070ba] hover:bg-[#005ea6] text-white font-bold shadow-md shadow-blue-500/20 transition-all group">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white/15 flex items-center justify-center text-xl">
+                            <i class="fa-brands fa-paypal"></i>
+                        </div>
+                        <div class="text-left">
+                            <span class="block text-sm">Dukung via PayPal</span>
+                            <span class="block text-[11px] font-normal text-blue-100">Pembayaran Internasional (paypal.me/arielrcu)</span>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-sm opacity-80 group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+
+                <!-- 2. Lokal (QRIS / E-Wallet): Trakteer -->
+                <a href="https://trakteer.id/arielrcu" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3.5 rounded-2xl bg-gradient-to-r from-rose-600 to-red-600 hover:from-rose-700 hover:to-red-700 text-white font-bold shadow-md shadow-rose-500/20 transition-all group">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white/15 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-mug-hot"></i>
+                        </div>
+                        <div class="text-left">
+                            <span class="block text-sm">Dukung via Trakteer</span>
+                            <span class="block text-[11px] font-normal text-rose-100">Lokal Indonesia: QRIS, GoPay, OVO, DANA</span>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-sm opacity-80 group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+            </div>
+
+            <!-- Divider -->
+            <div class="relative my-5">
+                <div class="absolute inset-0 flex items-center">
+                    <div class="w-full border-t border-slate-200"></div>
+                </div>
+                <div class="relative flex justify-center text-xs">
+                    <span class="px-3 bg-white text-slate-400 font-medium">atau akses langsung tanpa biaya</span>
+                </div>
+            </div>
+
+            <!-- Tombol Download as Guest -->
+            <button onclick="downloadSourceAsGuest()" class="w-full py-3.5 px-4 rounded-2xl bg-slate-100 hover:bg-emerald-50 text-slate-800 hover:text-emerald-800 border border-slate-200 hover:border-emerald-300 font-bold text-sm flex items-center justify-center gap-2 transition-all active:scale-98 cursor-pointer">
+                <i class="fa-solid fa-download text-emerald-600"></i>
+                <span>Download as Guest</span>
+            </button>
+
+            <p id="download-toast" class="hidden mt-3 text-center text-xs font-semibold text-emerald-600">
+                <i class="fa-solid fa-circle-check mr-1"></i> File <code>edukasi-simulasi-catur-penguat-otak.html</code> sedang diunduh!
+            </p>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
+    <script>
+        /* =====================================================================
+           1. NAVIGASI MOBILE & ACCORDION SIDEBAR
+           ===================================================================== */
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        function toggleAccordion(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            const isHidden = content.classList.contains('hidden');
+            if (isHidden) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        /* =====================================================================
+           2. MODAL MONETISASI & DOWNLOAD SOURCE CODE OTOMATIS
+           ===================================================================== */
+        const resourceModal = document.getElementById('resource-modal');
+
+        function openResourceModal() {
+            resourceModal.classList.remove('hidden');
+            resourceModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeResourceModal() {
+            resourceModal.classList.add('hidden');
+            resourceModal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Tutup modal saat klik di luar area kartu
+        resourceModal.addEventListener('click', (e) => {
+            if (e.target === resourceModal) closeResourceModal();
+        });
+
+        // Fungsi mengunduh keseluruhan file HTML saat ini secara otomatis
+        function downloadSourceAsGuest() {
+            try {
+                const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+                const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'edukasi-simulasi-catur-penguat-otak.html';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+
+                const toast = document.getElementById('download-toast');
+                toast.classList.remove('hidden');
+                setTimeout(() => toast.classList.add('hidden'), 4000);
+            } catch (err) {
+                console.error('Gagal mengunduh file:', err);
+            }
+        }
+
+        /* =====================================================================
+           3. KARTU INTERAKTIF PENGENALAN 6 BIDAK CATUR
+           ===================================================================== */
+        const piecesInfo = [
+            {
+                id: 'k',
+                symbol: '♚',
+                name: 'Raja (King)',
+                points: 'Nilai: Tak Terhingga (∞)',
+                desc: 'Bidak terpenting dalam catur. Dapat melangkah 1 petak ke segala arah (horizontal, vertikal, diagonal). Jika Raja terkena skak dan tidak bisa menghindar, permainan berakhir Skakmat.'
+            },
+            {
+                id: 'q',
+                symbol: '♛',
+                name: 'Menteri / Ratu (Queen)',
+                points: 'Nilai: 9 Poin',
+                desc: 'Perwira terkuat di atas papan. Menggabungkan kekuatan Benteng dan Gajah: dapat melangkah sejauh mungkin secara lurus maupun diagonal selama tidak terhalang.'
+            },
+            {
+                id: 'r',
+                symbol: '♜',
+                name: 'Benteng (Rook)',
+                points: 'Nilai: 5 Poin',
+                desc: 'Perwira berat yang bergerak lurus secara vertikal maupun horizontal sejauh mungkin. Sangat kuat saat menguasai lajur terbuka dan baris ke-7.'
+            },
+            {
+                id: 'b',
+                symbol: '♝',
+                name: 'Gajah / Peluncur (Bishop)',
+                points: 'Nilai: 3 Poin',
+                desc: 'Bergerak secara diagonal sejauh mungkin. Setiap pemain memiliki satu Gajah petak terang dan satu Gajah petak gelap yang bekerja harmonis.'
+            },
+            {
+                id: 'n',
+                symbol: '♞',
+                name: 'Kuda (Knight)',
+                points: 'Nilai: 3 Poin',
+                desc: 'Satu-satunya bidak yang dapat melompati bidak lain! Bergerak membentuk huruf "L" (2 petak lurus + 1 petak menyamping) dan selalu mendarat di warna petak berbeda.'
+            },
+            {
+                id: 'p',
+                symbol: '♟',
+                name: 'Pion / Bidak (Pawn)',
+                points: 'Nilai: 1 Poin',
+                desc: 'Prajurit garis depan. Maju 1 petak lurus (atau 2 petak dari posisi awal), memakan 1 petak secara diagonal, dan dapat berpromosi menjadi Menteri di ujung papan.'
+            }
+        ];
+
+        const piecesGrid = document.getElementById('pieces-grid');
+        piecesInfo.forEach((piece, index) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `piece-card-btn flex items-center gap-3 p-3 rounded-2xl border text-left transition-all cursor-pointer ${
+                index === 0
+                    ? 'bg-sky-600 text-white border-sky-600 shadow-md'
+                    : 'bg-white hover:bg-sky-50 text-slate-800 border-slate-200'
+            }`;
+            btn.innerHTML = `
+                <span class="text-2xl sm:text-3xl leading-none">${piece.symbol}</span>
+                <div>
+                    <span class="block font-bold text-xs sm:text-sm">${piece.name.split(' ')[0]}</span>
+                    <span class="block text-[11px] opacity-80">${piece.points.replace('Nilai: ', '')}</span>
+                </div>
+            `;
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.piece-card-btn').forEach(el => {
+                    el.className = 'piece-card-btn flex items-center gap-3 p-3 rounded-2xl border text-left transition-all cursor-pointer bg-white hover:bg-sky-50 text-slate-800 border-slate-200';
+                });
+                btn.className = 'piece-card-btn flex items-center gap-3 p-3 rounded-2xl border text-left transition-all cursor-pointer bg-sky-600 text-white border-sky-600 shadow-md';
+
+                document.getElementById('piece-detail-icon').textContent = piece.symbol;
+                document.getElementById('piece-detail-name').textContent = piece.name;
+                document.getElementById('piece-detail-points').textContent = piece.points;
+                document.getElementById('piece-detail-desc').textContent = piece.desc;
+            });
+            piecesGrid.appendChild(btn);
+        });
+
+        /* =====================================================================
+           4. SIMULASI PAPAN CATUR INTERAKTIF (CHESS.JS + AI + PUZZLE)
+           ===================================================================== */
+        const game = new Chess();
+        const boardEl = document.getElementById('chessboard');
+        const modeSelect = document.getElementById('game-mode');
+        let selectedSquare = null;
+        let legalMovesForSelected = [];
+        let boardOrientation = 'w'; // 'w' = Putih di bawah, 'b' = Hitam di bawah
+        let lastMove = null;
+        let aiThinking = false;
+
+        // Simbol Unicode Bidak Catur yang Jelas & Kontras
+        const unicodePieces = {
+            w: { k: '♔', q: '♕', r: '♖', b: '♗', n: '♘', p: '♙' },
+            b: { k: '♚', q: '♛', r: '♜', b: '♝', n: '♞', p: '♟' }
+        };
+
+        // Koleksi Puzzle Skakmat 1 Langkah (Mate in 1)
+        const puzzles = [
+            {
+                fen: '6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1',
+                prompt: 'Giliran Putih: Lakukan Back-Rank Checkmate dalam 1 langkah!',
+                solutionSan: 'Rd8#'
+            },
+            {
+                fen: 'r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4',
+                prompt: 'Giliran Putih: Lancarkan Skakmat Pelajar (Scholar’s Mate) dalam 1 langkah!',
+                solutionSan: 'Qxf7#'
+            },
+            {
+                fen: '5rk1/5ppp/8/8/8/2B5/5PPP/6K1 w - - 0 1',
+                prompt: 'Giliran Putih: Gunakan Gajah untuk menekan diagonal g7!',
+                solutionSan: 'Bxg7#'
+            },
+            {
+                fen: 'r2qkb1r/pp2nppp/3p4/2pNN1B1/2BnP3/3P4/PPP2PPP/R2bK2R w KQkq - 1 10',
+                prompt: 'Giliran Putih: Skakmat Kuda klasik (Legall’s Mate) dalam 1 langkah!',
+                solutionSan: 'Nf6#'
+            }
+        ];
+        let currentPuzzleIdx = 0;
+
+        function renderBoard() {
+            boardEl.innerHTML = '';
+            const boardState = game.board();
+            const files = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
+
+            const rows = boardOrientation === 'w' ? [0, 1, 2, 3, 4, 5, 6, 7] : [7, 6, 5, 4, 3, 2, 1, 0];
+            const cols = boardOrientation === 'w' ? [0, 1, 2, 3, 4, 5, 6, 7] : [7, 6, 5, 4, 3, 2, 1, 0];
+
+            rows.forEach((rIdx) => {
+                cols.forEach((cIdx) => {
+                    const squareName = files[cIdx] + (8 - rIdx);
+                    const isLight = (rIdx + cIdx) % 2 === 0;
+                    const piece = boardState[rIdx][cIdx];
+
+                    const sqDiv = document.createElement('div');
+                    let bgClass = isLight ? 'bg-amber-50' : 'bg-emerald-600/85';
+
+                    // Sorotan petak terpilih & langkah terakhir
+                    if (selectedSquare === squareName) {
+                        bgClass = 'bg-sky-300';
+                    } else if (lastMove && (lastMove.from === squareName || lastMove.to === squareName)) {
+                        bgClass = isLight ? 'bg-amber-200' : 'bg-emerald-500';
+                    }
+
+                    // Sorotan langkah legal
+                    const targetMove = legalMovesForSelected.find(m => m.to === squareName);
+                    let indicatorClass = '';
+                    if (targetMove) {
+                        indicatorClass = targetMove.captured ? 'legal-capture' : 'legal-dot';
+                    }
+
+                    sqDiv.className = `chess-square ${bgClass} ${indicatorClass}`;
+                    sqDiv.dataset.square = squareName;
+
+                    // Label koordinat kecil di pinggir papan
+                    if ((boardOrientation === 'w' && cIdx === 0) || (boardOrientation === 'b' && cIdx === 7)) {
+                        const rankLabel = document.createElement('span');
+                        rankLabel.className = `absolute top-0.5 left-1 text-[9px] font-bold pointer-events-none ${isLight ? 'text-emerald-800/70' : 'text-amber-50/80'}`;
+                        rankLabel.textContent = 8 - rIdx;
+                        sqDiv.appendChild(rankLabel);
+                    }
+                    if ((boardOrientation === 'w' && rIdx === 7) || (boardOrientation === 'b' && rIdx === 0)) {
+                        const fileLabel = document.createElement('span');
+                        fileLabel.className = `absolute bottom-0.5 right-1 text-[9px] font-bold pointer-events-none ${isLight ? 'text-emerald-800/70' : 'text-amber-50/80'}`;
+                        fileLabel.textContent = files[cIdx];
+                        sqDiv.appendChild(fileLabel);
+                    }
+
+                    // Render Bidak
+                    if (piece) {
+                        const pieceSpan = document.createElement('span');
+                        pieceSpan.className = `chess-piece ${piece.color === 'w' ? 'text-white' : 'text-slate-950'}`;
+                        // Stroke kontras agar bidak putih terlihat sangat tajam di petak terang
+                        if (piece.color === 'w') {
+                            pieceSpan.style.textShadow = '0 1px 2px rgba(15,23,42,0.85), 0 0 1px #0f172a';
+                        }
+                        pieceSpan.textContent = unicodePieces[piece.color][piece.type];
+                        sqDiv.appendChild(pieceSpan);
+                    }
+
+                    sqDiv.addEventListener('click', () => handleSquareClick(squareName));
+                    boardEl.appendChild(sqDiv);
+                });
+            });
+
+            updateStatusUI();
+        }
+
+        function handleSquareClick(square) {
+            if (aiThinking || game.game_over()) return;
+
+            const mode = modeSelect.value;
+            // Jika melawan AI, pengguna hanya mengendalikan Putih
+            if ((mode === 'ai-easy' || mode === 'ai-medium' || mode === 'puzzle') && game.turn() !== 'w') {
+                return;
+            }
+
+            // Cek apakah klik bertujuan mengeksekusi langkah legal
+            const moveObj = legalMovesForSelected.find(m => m.to === square);
+            if (moveObj) {
+                const executed = game.move({
+                    from: selectedSquare,
+                    to: square,
+                    promotion: 'q' // Otomatis promosi ke Menteri
+                });
+
+                if (executed) {
+                    lastMove = executed;
+                    selectedSquare = null;
+                    legalMovesForSelected = [];
+                    renderBoard();
+
+                    // Cek mode Puzzle
+                    if (mode === 'puzzle') {
+                        handlePuzzleValidation(executed);
+                        return;
+                    }
+
+                    // Jika melawan AI dan permainan belum selesai, jalankan AI
+                    if (!game.game_over() && (mode === 'ai-easy' || mode === 'ai-medium')) {
+                        aiThinking = true;
+                        updateStatusUI();
+                        setTimeout(() => {
+                            makeAIMove(mode);
+                            aiThinking = false;
+                            renderBoard();
+                        }, 420);
+                    }
+                    return;
+                }
+            }
+
+            // Pilih bidak baru milik giliran aktif
+            const piece = game.get(square);
+            if (piece && piece.color === game.turn()) {
+                selectedSquare = square;
+                legalMovesForSelected = game.moves({ square: square, verbose: true });
+            } else {
+                selectedSquare = null;
+                legalMovesForSelected = [];
+            }
+            renderBoard();
+        }
+
+        // Mesin AI Sederhana (Evaluasi Materi + Taktik Skak/Tangkapan)
+        function makeAIMove(difficulty) {
+            const possibleMoves = game.moves({ verbose: true });
+            if (possibleMoves.length === 0) return;
+
+            if (difficulty === 'ai-easy') {
+                // Memprioritaskan tangkapan sederhana atau langkah acak
+                const captures = possibleMoves.filter(m => m.captured);
+                const chosen = captures.length > 0 && Math.random() > 0.35
+                    ? captures[Math.floor(Math.random() * captures.length)]
+                    : possibleMoves[Math.floor(Math.random() * possibleMoves.length)];
+                lastMove = game.move(chosen);
+                return;
+            }
+
+            // Mode Taktis (ai-medium): Evaluasi nilai bidak + bonus skakmat/pusat
+            const pieceValues = { p: 10, n: 32, b: 33, r: 50, q: 90, k: 900 };
+            let bestMove = null;
+            let bestScore = -99999;
+
+            for (const move of possibleMoves) {
+                game.move(move);
+                let score = 0;
+
+                if (game.in_checkmate()) {
+                    score = 10000;
+                } else {
+                    // Hitung selisih materi papan
+                    const board = game.board();
+                    for (let r = 0; r < 8; r++) {
+                        for (let c = 0; c < 8; c++) {
+                            const p = board[r][c];
+                            if (p) {
+                                const val = pieceValues[p.type] || 0;
+                                score += (p.color === 'b' ? val : -val);
+                            }
+                        }
+                    }
+                    if (game.in_check()) score += 8;
+                    if (['d4', 'd5', 'e4', 'e5'].includes(move.to)) score += 3;
+                }
+                game.undo();
+
+                // Sedikit variasi acak agar permainan tidak monoton
+                score += (Math.random() * 2 - 1);
+                if (score > bestScore) {
+                    bestScore = score;
+                    bestMove = move;
+                }
+            }
+
+            lastMove = game.move(bestMove || possibleMoves[0]);
+        }
+
+        function handlePuzzleValidation(executedMove) {
+            const currentPuzzle = puzzles[currentPuzzleIdx];
+            const statusText = document.getElementById('game-status-text');
+            if (game.in_checkmate() || executedMove.san === currentPuzzle.solutionSan) {
+                statusText.innerHTML = `<span class="text-emerald-700 font-bold"><i class="fa-solid fa-trophy text-amber-500 mr-1"></i> Luar Biasa! Skakmat ditemukan (${executedMove.san})!</span>`;
+            } else {
+                statusText.innerHTML = `<span class="text-rose-600 font-bold">Belum tepat! Coba cari langkah yang langsung menskakmat Raja Hitam.</span>`;
+                setTimeout(() => {
+                    game.undo();
+                    lastMove = null;
+                    renderBoard();
+                }, 950);
+            }
+        }
+
+        function nextPuzzle() {
+            currentPuzzleIdx = (currentPuzzleIdx + 1) % puzzles.length;
+            loadCurrentPuzzle();
+        }
+
+        function loadCurrentPuzzle() {
+            const p = puzzles[currentPuzzleIdx];
+            game.load(p.fen);
+            selectedSquare = null;
+            legalMovesForSelected = [];
+            lastMove = null;
+            document.getElementById('puzzle-prompt').textContent = p.prompt;
+            renderBoard();
+        }
+
+        function updateStatusUI() {
+            const turnPill = document.getElementById('turn-pill');
+            const statusText = document.getElementById('game-status-text');
+            const historyBox = document.getElementById('move-history');
+            const moveCountEl = document.getElementById('move-count');
+
+            const turnName = game.turn() === 'w' ? 'Giliran Putih' : 'Giliran Hitam';
+            turnPill.textContent = aiThinking ? 'AI Berpikir...' : turnName;
+
+            if (game.in_checkmate()) {
+                const winner = game.turn() === 'w' ? 'Hitam' : 'Putih';
+                statusText.innerHTML = `<span class="text-emerald-700 font-bold"><i class="fa-solid fa-crown text-amber-500 mr-1"></i> SKAKMAT! ${winner} Memenangkan Pertandingan!</span>`;
+            } else if (game.in_draw() || game.in_stalemate()) {
+                statusText.innerHTML = `<span class="text-amber-700 font-bold">Permainan Berakhir Seri (Remis)!</span>`;
+            } else if (game.in_check()) {
+                statusText.innerHTML = `<span class="text-rose-600 font-bold"><i class="fa-solid fa-triangle-exclamation mr-1"></i> SKAK! Lindungi Raja Anda sekarang.</span>`;
+            } else if (!aiThinking && modeSelect.value !== 'puzzle') {
+                statusText.textContent = game.turn() === 'w'
+                    ? 'Pilih bidak Putih untuk melihat langkah yang sah.'
+                    : 'Giliran Hitam melangkah.';
+            }
+
+            // Render Riwayat Notasi Langkah
+            const history = game.history();
+            moveCountEl.textContent = `${history.length} Langkah`;
+            if (history.length === 0) {
+                historyBox.innerHTML = '<p class="text-slate-400 italic font-sans">Belum ada langkah dimainkan...</p>';
+            } else {
+                let rowsHtml = '';
+                for (let i = 0; i < history.length; i += 2) {
+                    const moveNum = Math.floor(i / 2) + 1;
+                    const whiteMove = history[i] || '';
+                    const blackMove = history[i + 1] || '';
+                    rowsHtml += `
+                        <div class="flex items-center px-2 py-1 rounded hover:bg-slate-100">
+                            <span class="w-8 text-slate-400 font-semibold">${moveNum}.</span>
+                            <span class="w-20 font-bold text-slate-800">${whiteMove}</span>
+                            <span class="w-20 font-bold text-sky-700">${blackMove}</span>
+                        </div>
+                    `;
+                }
+                historyBox.innerHTML = rowsHtml;
+                historyBox.scrollTop = historyBox.scrollHeight;
+            }
+
+            // Hitung Bidak yang Termakan
+            const historyVerbose = game.history({ verbose: true });
+            const whiteCaptured = [];
+            const blackCaptured = [];
+            historyVerbose.forEach(m => {
+                if (m.captured) {
+                    if (m.color === 'w') whiteCaptured.push(unicodePieces.b[m.captured]);
+                    else blackCaptured.push(unicodePieces.w[m.captured]);
+                }
+            });
+            document.getElementById('captured-by-white').textContent = whiteCaptured.join(' ');
+            document.getElementById('captured-by-black').textContent = blackCaptured.join(' ');
+        }
+
+        function resetGame() {
+            aiThinking = false;
+            selectedSquare = null;
+            legalMovesForSelected = [];
+            lastMove = null;
+            if (modeSelect.value === 'puzzle') {
+                loadCurrentPuzzle();
+            } else {
+                game.reset();
+                renderBoard();
+            }
+        }
+
+        function undoMove() {
+            if (aiThinking) return;
+            const mode = modeSelect.value;
+            if (mode === 'ai-easy' || mode === 'ai-medium') {
+                game.undo(); // Undo langkah AI
+                game.undo(); // Undo langkah pemain
+            } else {
+                game.undo();
+            }
+            selectedSquare = null;
+            legalMovesForSelected = [];
+            lastMove = null;
+            renderBoard();
+        }
+
+        function flipBoard() {
+            boardOrientation = boardOrientation === 'w' ? 'b' : 'w';
+            const topLabel = document.getElementById('top-player-label');
+            const bottomLabel = document.getElementById('bottom-player-label');
+            const topBadge = document.getElementById('top-player-badge');
+            const bottomBadge = document.getElementById('bottom-player-badge');
+
+            if (boardOrientation === 'w') {
+                topLabel.textContent = 'Hitam';
+                bottomLabel.textContent = 'Putih';
+                topBadge.className = 'w-3 h-3 rounded-full bg-slate-800';
+                bottomBadge.className = 'w-3 h-3 rounded-full bg-white border border-slate-400';
+            } else {
+                topLabel.textContent = 'Putih';
+                bottomLabel.textContent = 'Hitam';
+                topBadge.className = 'w-3 h-3 rounded-full bg-white border border-slate-400';
+                bottomBadge.className = 'w-3 h-3 rounded-full bg-slate-800';
+            }
+            renderBoard();
+        }
+
+        modeSelect.addEventListener('change', () => {
+            const puzzleBanner = document.getElementById('puzzle-banner');
+            const topLabel = document.getElementById('top-player-label');
+            if (modeSelect.value === 'puzzle') {
+                puzzleBanner.classList.remove('hidden');
+                topLabel.textContent = 'Hitam (Posisi Taktik)';
+                loadCurrentPuzzle();
+            } else {
+                puzzleBanner.classList.add('hidden');
+                topLabel.textContent = modeSelect.value === 'pvp' ? 'Hitam (Pemain 2)' : 'Hitam (Bot AI)';
+                resetGame();
+            }
+        });
+
+        /* =====================================================================
+           5. MINI GIMNASIUM OTAK: LATIHAN VISI SPASIAL WARNA PETAK
+           ===================================================================== */
+        let currentCoord = 'e4';
+        let visionCorrect = 0;
+        let visionTotal = 0;
+
+        function generateRandomCoord() {
+            const files = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
+            const fIdx = Math.floor(Math.random() * 8);
+            const rank = Math.floor(Math.random() * 8) + 1;
+            currentCoord = files[fIdx] + rank;
+            document.getElementById('vision-coord').textContent = currentCoord;
+        }
+
+        function checkSquareColor(userChoice) {
+            const files = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
+            const fileNum = files.indexOf(currentCoord[0]) + 1;
+            const rankNum = parseInt(currentCoord[1], 10);
+            // Jika jumlah indeks kolom + baris genap -> Petak Gelap; jika ganjil -> Petak Terang
+            const actualColor = (fileNum + rankNum) % 2 === 0 ? 'dark' : 'light';
+
+            visionTotal++;
+            const feedbackEl = document.getElementById('vision-feedback');
+            if (userChoice === actualColor) {
+                visionCorrect++;
+                feedbackEl.innerHTML = `<span class="text-emerald-300 font-bold"><i class="fa-solid fa-check-circle mr-1"></i> Tepat! Petak ${currentCoord} berwarna ${actualColor === 'light' ? 'Terang' : 'Gelap'}.</span>`;
+            } else {
+                feedbackEl.innerHTML = `<span class="text-amber-300 font-bold"><i class="fa-solid fa-circle-info mr-1"></i> Kurang tepat! Petak ${currentCoord} sebenarnya berwarna ${actualColor === 'light' ? 'Terang' : 'Gelap'}.</span>`;
+            }
+
+            document.getElementById('vision-score').textContent = `${visionCorrect} / ${visionTotal}`;
+            generateRandomCoord();
+        }
+
+        // Inisialisasi saat halaman siap
+        window.addEventListener('DOMContentLoaded', () => {
+            renderBoard();
+            generateRandomCoord();
+        });
+    </script>
+</body>
+</html>
