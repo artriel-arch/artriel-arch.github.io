@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>NeuroPlast Lab — Simulasi Visual Neuroplasticity Manusia Interaktif</title>
+    <meta name="title" content="NeuroPlast Lab — Simulasi Visual Neuroplasticity Manusia Interaktif">
+    <meta name="description" content="Jelajahi cara otak manusia belajar, beradaptasi, dan membentuk koneksi saraf baru melalui simulasi visual neuroplasticity real-time yang interaktif. Dibuat oleh Ariel Usman.">
+    <meta name="keywords" content="neuroplasticity, simulasi otak, jaringan saraf, neuron, sinapsis, hebbian learning, edukasi sains, neurosains interaktif, ariel usman, neuroplast lab">
+    <meta name="author" content="Ariel Usman">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="language" content="Indonesian">
+    <meta name="revisit-after" content="7 days">
+    <meta name="theme-color" content="#06b6d4">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://neuroplastlab.vercel.app/">
+    <meta property="og:title" content="NeuroPlast Lab — Simulasi Visual Neuroplasticity Manusia">
+    <meta property="og:description" content="Pahami konsep 'Neurons that fire together, wire together' lewat simulasi interaktif jaringan saraf real-time. Responsif untuk Android, iPad, dan Desktop.">
+    <meta property="og:image" content="https://placehold.co/1200x630/06b6d4/ffffff?text=NeuroPlast+Lab+%E2%80%94+Simulasi+Neuroplasticity">
+    <meta property="og:image:alt" content="Pratinjau Simulasi Visual Neuroplasticity NeuroPlast Lab">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="NeuroPlast Lab">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://neuroplastlab.vercel.app/">
+    <meta name="twitter:title" content="NeuroPlast Lab — Simulasi Visual Neuroplasticity Manusia">
+    <meta name="twitter:description" content="Simulasi interaktif real-time bagaimana otak manusia memperkuat koneksi sinapsis saat belajar hal baru.">
+    <meta name="twitter:image" content="https://placehold.co/1200x630/6366f1/ffffff?text=NeuroPlast+Lab+Interactive">
+    <meta name="twitter:creator" content="@arielrcun">
+
+    <!-- Inline SVG Favicon (Modern Brain/Neuron Icon) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2306b6d4'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23fff'/%3E%3Ccircle cx='18' cy='20' r='4' fill='%23a5f3fc'/%3E%3Ccircle cx='46' cy='20' r='4' fill='%23a5f3fc'/%3E%3Ccircle cx='18' cy='44' r='4' fill='%23c7d2fe'/%3E%3Ccircle cx='46' cy='44' r='4' fill='%23c7d2fe'/%3E%3Cpath d='M32 32L18 20M32 32L46 20M32 32L18 44M32 32L46 44M18 20L46 20M18 44L46 44' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' opacity='0.85'/%3E%3C/svg%3E">
+
+    <!-- Structured Data (JSON-LD Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "NeuroPlast Lab",
+      "alternateName": "Simulasi Visual Neuroplasticity Manusia",
+      "url": "https://neuroplastlab.vercel.app/",
+      "description": "Aplikasi web edukasi interaktif untuk mensimulasikan neuroplasticity otak manusia secara visual dan real-time.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Android, iOS, iPadOS, Windows, Linux, macOS",
+      "inLanguage": "id-ID",
+      "author": {
+        "@type": "Person",
+        "name": "Ariel Usman",
+        "sameAs": "https://instagram.com/arielrcun"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "IDR"
+      }
+    }
+    </script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        cyanx: '#06b6d4',
+                        indigox: '#6366f1',
+                        emeraldx: '#10b981',
+                        amberx: '#f59e0b',
+                    },
+                    animation: {
+                        'blob': 'blob 10s infinite alternate',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '50%': { transform: 'translate(30px, -25px) scale(1.08)' },
+                            '100%': { transform: 'translate(-20px, 20px) scale(0.95)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- FontAwesome 6 Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom Minimal Styles for Glassmorphism & Sliders -->
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #0f172a;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.68);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.75);
+        }
+        .glass-strong {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+        }
+        .glass-dark-canvas {
+            background: radial-gradient(circle at 50% 45%, #0f172a 0%, #091124 65%, #020617 100%);
+        }
+        /* Custom Range Slider */
+        input[type=range] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            height: 6px;
+            border-radius: 9999px;
+            background: linear-gradient(90deg, #06b6d4 0%, #6366f1 100%);
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            margin-top: -6px;
+            background-color: #ffffff;
+            border: 3px solid #06b6d4;
+            height: 18px;
+            width: 18px;
+            border-radius: 9999px;
+            box-shadow: 0 2px 6px rgba(6, 182, 212, 0.4);
+            transition: transform 0.15s ease;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        /* Smooth Accordion */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, opacity 0.35s ease;
+            opacity: 0;
+        }
+        .accordion-item.active .accordion-content {
+            max-height: 300px;
+            opacity: 1;
+        }
+        .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+        /* Canvas touch handling */
+        #neuroCanvas {
+            touch-action: none;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-slate-800 bg-slate-50 selection:bg-cyan-200 selection:text-cyan-900">
+
+    <!-- Background Decorative Gradients -->
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+        <div class="absolute -top-32 -left-32 w-96 h-96 bg-cyan-300/35 rounded-full mix-blend-multiply filter blur-3xl animate-blob"></div>
+        <div class="absolute top-20 -right-24 w-96 h-96 bg-indigo-300/35 rounded-full mix-blend-multiply filter blur-3xl animate-blob" style="animation-delay: 2s;"></div>
+        <div class="absolute bottom-0 left-1/3 w-96 h-96 bg-emerald-200/35 rounded-full mix-blend-multiply filter blur-3xl animate-blob" style="animation-delay: 4s;"></div>
+    </div>
+
+    <!-- ==================== NAVBAR (Sticky Glassmorph) ==================== -->
+    <nav class="sticky top-0 z-40 glass shadow-sm shadow-slate-200/60 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Kiri: Nama Project + Icon -->
+                <a href="#beranda" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-500 to-indigo-600 flex items-center justify-center text-white shadow-md shadow-cyan-500/25 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-brain text-lg"></i>
+                    </div>
+                    <div class="flex flex-col leading-tight">
+                        <span class="font-extrabold text-lg tracking-tight bg-gradient-to-r from-cyan-600 to-indigo-600 bg-clip-text text-transparent">NeuroPlast Lab</span>
+                        <span class="text-[10px] font-medium text-slate-500 uppercase tracking-wider">Simulasi Saraf Interaktif</span>
+                    </div>
+                </a>
+
+                <!-- Kanan: Desktop Menu -->
+                <div class="hidden md:flex items-center gap-1 lg:gap-2">
+                    <a href="#beranda" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-cyan-600 hover:bg-white/60 transition">Beranda</a>
+                    <a href="#simulasi" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-cyan-600 hover:bg-white/60 transition">Simulasi</a>
+                    <a href="#fitur" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-cyan-600 hover:bg-white/60 transition">Fitur</a>
+                    <a href="#edukasi" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-cyan-600 hover:bg-white/60 transition">Edukasi</a>
+                    <button onclick="openDownloadModal()" class="ml-2 inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-600 hover:to-indigo-700 shadow-md shadow-indigo-500/25 active:scale-95 transition">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Unduh Kode</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="flex md:hidden items-center gap-2">
+                    <button onclick="toggleSidebar()" aria-label="Buka Glosarium" class="p-2.5 rounded-xl text-indigo-600 bg-indigo-50 hover:bg-indigo-100 transition">
+                        <i class="fa-solid fa-book-open"></i>
+                    </button>
+                    <button id="mobileMenuBtn" aria-label="Menu Navigasi" class="p-2.5 rounded-xl text-slate-700 bg-white/70 border border-slate-200/80 hover:bg-white transition">
+                        <i class="fa-solid fa-bars text-lg" id="mobileMenuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden md:hidden glass-strong border-t border-slate-200/60 px-4 pt-2 pb-4 space-y-1.5 shadow-lg">
+            <a href="#beranda" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700 transition"><i class="fa-solid fa-house w-6 text-cyan-500"></i>Beranda</a>
+            <a href="#simulasi" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700 transition"><i class="fa-solid fa-diagram-project w-6 text-indigo-500"></i>Simulasi</a>
+            <a href="#fitur" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700 transition"><i class="fa-solid fa-wand-magic-sparkles w-6 text-emerald-500"></i>Fitur</a>
+            <a href="#edukasi" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700 transition"><i class="fa-solid fa-graduation-cap w-6 text-amber-500"></i>Edukasi</a>
+            <button onclick="openDownloadModal(); closeMobileMenu();" class="w-full mt-2 flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-indigo-600 shadow-md shadow-indigo-500/20">
+                <i class="fa-solid fa-cloud-arrow-down"></i>
+                Unduh Kode Resource
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HEADER / HERO (Glassmorph) ==================== -->
+    <header id="beranda" class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+        <!-- Subtle Neural Background Canvas -->
+        <canvas id="heroBgCanvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-65"></canvas>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass rounded-3xl p-6 sm:p-10 lg:p-12 shadow-2xl shadow-cyan-900/10 text-center">
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-cyan-50 to-indigo-50 border border-cyan-200/80 text-xs sm:text-sm font-semibold text-cyan-700 mb-6 animate-float">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                    <span>Edukasi Neurosains Interaktif • Real-Time</span>
+                </div>
+
+                <!-- Title -->
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight mb-5">
+                    Simulasi Visual
+                    <span class="bg-gradient-to-r from-cyan-500 via-indigo-600 to-emerald-500 bg-clip-text text-transparent">
+                        Neuroplasticity Manusia
+                    </span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="max-w-2xl mx-auto text-sm sm:text-base lg:text-lg text-slate-600 leading-relaxed mb-8">
+                    Saksikan bagaimana otak Anda membentuk, memperkuat, dan memangkas koneksi saraf secara langsung. Terinspirasi dari prinsip Hebbian Learning:
+                    <span class="font-semibold text-indigo-700 italic">"Neurons that fire together, wire together."</span>
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+                    <a href="#simulasi" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl text-sm sm:text-base font-bold text-white bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-600 hover:to-indigo-700 shadow-lg shadow-cyan-500/30 active:scale-95 transition">
+                        <i class="fa-solid fa-play"></i>
+                        Mulai Simulasi
+                    </a>
+                    <button onclick="openDownloadModal()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl text-sm sm:text-base font-bold text-indigo-700 bg-white/90 hover:bg-white border-2 border-indigo-200 hover:border-indigo-400 shadow-md shadow-indigo-500/10 active:scale-95 transition">
+                        <i class="fa-solid fa-code text-cyan-600"></i>
+                        Unduh Kode Resource
+                    </button>
+                </div>
+
+                <!-- Mini Device Support Badges -->
+                <div class="mt-8 pt-6 border-t border-slate-200/70 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-slate-500">
+                    <span class="flex items-center gap-1.5"><i class="fa-brands fa-android text-emerald-500 text-sm"></i> HP Android</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-tablet-screen-button text-cyan-500 text-sm"></i> Tablet iPad</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-laptop-code text-indigo-500 text-sm"></i> Windows / Linux</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== FLOATING SIDEBAR TOGGLE (Desktop & Tablet) ==================== -->
+    <button onclick="toggleSidebar()" id="sidebarToggleBtn" aria-label="Buka Sidebar Informasi" class="hidden md:flex fixed right-0 top-1/2 -translate-y-1/2 z-30 items-center gap-2 bg-gradient-to-b from-indigo-600 to-cyan-600 text-white py-3.5 px-3 rounded-l-2xl shadow-lg shadow-indigo-600/30 hover:pr-4 transition-all group">
+        <i class="fa-solid fa-book-open-reader text-lg"></i>
+        <span class="text-xs font-bold tracking-wider uppercase [writing-mode:vertical-rl] rotate-180">Glosarium & Tips</span>
+    </button>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 pb-20">
+
+        <!-- ========== SECTION 1: SIMULASI INTERAKTIF (HTML5 CANVAS) ========== -->
+        <section id="simulasi" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-cyan-600 mb-1">
+                        <i class="fa-solid fa-bolt"></i> Laboratorium Interaktif
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Kanvas Jaringan Saraf Real-Time</h2>
+                    <p class="text-sm text-slate-600 mt-1">Klik atau sentuh neuron (atau geser di antara neuron) untuk menembakkan impuls listrik dan memperkuat sinapsis.</p>
+                </div>
+                <button onclick="toggleSidebar()" class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 transition">
+                    <i class="fa-solid fa-circle-info"></i> Buka Glosarium & Panduan
+                </button>
+            </div>
+
+            <!-- Main Simulation Card -->
+            <div class="glass rounded-3xl p-4 sm:p-6 shadow-xl shadow-slate-300/40 border border-white">
+                
+                <!-- Real-Time Stats Bar -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+                    <div class="bg-white/80 rounded-2xl p-3.5 border border-slate-100 flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-cyan-100 text-cyan-600 flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-medium text-slate-500">Sinapsis Aktif</p>
+                            <p id="statSynapses" class="text-xl font-extrabold text-slate-900">0</p>
+                        </div>
+                    </div>
+                    <div class="bg-white/80 rounded-2xl p-3.5 border border-slate-100 flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-wave-square"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-medium text-slate-500">Rata-rata Kekuatan Koneksi</p>
+                            <p id="statStrength" class="text-xl font-extrabold text-slate-900">0%</p>
+                        </div>
+                    </div>
+                    <div class="bg-white/80 rounded-2xl p-3.5 border border-slate-100 flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-lg shrink-0" id="statStatusIconWrap">
+                            <i class="fa-solid fa-heart-pulse" id="statStatusIcon"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-medium text-slate-500">Status Plastisitas</p>
+                            <p id="statStatus" class="text-sm sm:text-base font-extrabold text-emerald-600">Adaptif Optimal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mode / Scenario Buttons -->
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <button onclick="applyScenario('learn')" class="flex-1 min-w-[140px] inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:brightness-110 shadow-sm active:scale-95 transition">
+                        <i class="fa-solid fa-lightbulb"></i> Belajar Skill Baru
+                    </button>
+                    <button onclick="applyScenario('practice')" class="flex-1 min-w-[140px] inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-emerald-500 to-teal-500 hover:brightness-110 shadow-sm active:scale-95 transition">
+                        <i class="fa-solid fa-dumbbell"></i> Latihan Rutin
+                    </button>
+                    <button onclick="applyScenario('stress')" class="flex-1 min-w-[140px] inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-amber-500 to-orange-500 hover:brightness-110 shadow-sm active:scale-95 transition">
+                        <i class="fa-solid fa-battery-quarter"></i> Stres / Kurang Tidur
+                    </button>
+                    <button onclick="applyScenario('reset')" class="flex-1 min-w-[120px] inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 bg-white hover:bg-slate-100 border border-slate-200 shadow-sm active:scale-95 transition">
+                        <i class="fa-solid fa-rotate-right"></i> Reset Jaringan
+                    </button>
+                </div>
+
+                <!-- Interactive Canvas Container -->
+                <div class="relative w-full h-[360px] sm:h-[440px] lg:h-[500px] rounded-2xl overflow-hidden glass-dark-canvas shadow-inner border border-slate-700/50">
+                    <canvas id="neuroCanvas" class="block w-full h-full cursor-crosshair"></canvas>
+                    
+                    <!-- Floating Hint Overlay -->
+                    <div id="canvasHint" class="pointer-events-none absolute bottom-3 left-3 right-3 sm:left-auto sm:right-4 flex justify-center sm:justify-end">
+                        <div class="bg-slate-900/75 backdrop-blur-md text-cyan-200 border border-cyan-500/30 text-[11px] sm:text-xs font-medium px-3.5 py-1.5 rounded-full flex items-center gap-2 shadow-lg">
+                            <i class="fa-solid fa-hand-pointer animate-pulse"></i>
+                            <span>Sentuh / Klik neuron untuk menembakkan impuls listrik</span>
+                        </div>
+                    </div>
+
+                    <!-- Mode Toast inside Canvas -->
+                    <div id="modeBadge" class="pointer-events-none absolute top-3 left-3 bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-semibold px-3 py-1.5 rounded-xl flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+                        <span id="modeBadgeText">Mode: Interaksi Bebas</span>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-5 bg-white/75 rounded-2xl p-4 sm:p-5 border border-slate-100">
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold text-slate-700 mb-2">
+                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-gauge-high text-cyan-600"></i> Kecepatan Sinyal</span>
+                            <span id="speedVal" class="text-cyan-700 bg-cyan-50 px-2 py-0.5 rounded-md">1.0x</span>
+                        </div>
+                        <input type="range" id="speedSlider" min="0.4" max="2.5" step="0.1" value="1.0" class="w-full">
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold text-slate-700 mb-2">
+                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-nodes text-indigo-600"></i> Jumlah Neuron</span>
+                            <span id="neuronVal" class="text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-md">24</span>
+                        </div>
+                        <input type="range" id="neuronSlider" min="12" max="42" step="2" value="24" class="w-full">
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold text-slate-700 mb-2">
+                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-bolt text-amber-500"></i> Tingkat Stimulasi Otomatis</span>
+                            <span id="stimVal" class="text-amber-700 bg-amber-50 px-2 py-0.5 rounded-md">Sedang</span>
+                        </div>
+                        <input type="range" id="stimSlider" min="0" max="100" step="10" value="40" class="w-full">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SECTION 2: FITUR UNGGULAN ========== -->
+        <section id="fitur" class="scroll-mt-24">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-indigo-600 mb-2">
+                    <i class="fa-solid fa-sparkles"></i> Mengapa NeuroPlast Lab?
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Dirancang untuk Visualisasi Sains Modern</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">Menggabungkan keindahan estetika antarmuka masa depan dengan logika simulasi neurosains yang mudah dipahami.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="glass rounded-2xl p-6 hover:-translate-y-1 transition-all shadow-sm hover:shadow-lg border border-white">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-500 text-white flex items-center justify-center text-xl mb-4 shadow-md shadow-cyan-500/20">
+                        <i class="fa-solid fa-bolt-lightning"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">Hebbian Learning</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Setiap kali dua neuron aktif bersamaan, bobot sinapsis di antara keduanya otomatis menebal dan menguat.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-6 hover:-translate-y-1 transition-all shadow-sm hover:shadow-lg border border-white">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-500 to-violet-500 text-white flex items-center justify-center text-xl mb-4 shadow-md shadow-indigo-500/20">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">Multi-Perangkat</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Mendukung penuh layar sentuh pada HP Android & Tablet iPad serta interaksi mouse yang presisi di Komputer.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-6 hover:-translate-y-1 transition-all shadow-sm hover:shadow-lg border border-white">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-500 text-white flex items-center justify-center text-xl mb-4 shadow-md shadow-emerald-500/20">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">Metrik Real-Time</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Pantau langsung jumlah sinapsis aktif, persentase rata-rata kekuatan koneksi, dan status plastisitas jaringan.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-6 hover:-translate-y-1 transition-all shadow-sm hover:shadow-lg border border-white">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-500 text-white flex items-center justify-center text-xl mb-4 shadow-md shadow-amber-500/20">
+                        <i class="fa-solid fa-book-bookmark"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">Glosarium & Kuis</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Dilengkapi sidebar istilah neurosains yang bisa dibuka kapan saja beserta kuis cepat untuk menguji pemahaman.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SECTION 3: EDUKASI NEUROPLASTICITY & KUIS CEPAT ========== -->
+        <section id="edukasi" class="scroll-mt-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Kolom Kiri: 3 Pilar Neuroplasticity -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-emerald-600 mb-1">
+                            <i class="fa-solid fa-microscope"></i> Wawasan Sains
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Bagaimana Otak Berubah Sepanjang Hidup?</h2>
+                        <p class="text-sm text-slate-600 mt-1">Neuroplasticity adalah kemampuan alami otak untuk merestrukturisasi dirinya dengan membentuk koneksi saraf baru.</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="glass rounded-2xl p-5 flex gap-4 border border-white shadow-sm">
+                            <div class="w-12 h-12 rounded-2xl bg-cyan-100 text-cyan-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-scissors"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">Synaptic Pruning (Pemangkasan Sinapsis)</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">Seperti tukang kebun memangkas ranting kering, otak menghapus koneksi saraf yang jarang digunakan agar jalur yang penting bekerja lebih efisien. Terjadi aktif saat kita tidur nyenyak.</p>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-5 flex gap-4 border border-white shadow-sm">
+                            <div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">Myelination (Mielinisasi)</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">Latihan berulang membungkus akson dengan lapisan lemak bernama <em>mielin</em>. Lapisan ini bertindak seperti isolator kabel listrik yang mempercepat transmisi sinyal hingga berkali-kali lipat.</p>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-5 flex gap-4 border border-white shadow-sm">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">Neurogenesis (Pertumbuhan Neuron Baru)</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">Bahkan pada usia dewasa, otak tetap dapat menghasilkan neuron baru—terutama di area hipokampus yang berperan penting dalam memori, pembelajaran, dan regulasi emosi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Kuis Cepat Interaktif -->
+                <div class="lg:col-span-5">
+                    <div class="glass rounded-3xl p-6 shadow-xl shadow-indigo-900/5 border border-white">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-600 bg-amber-50 px-3 py-1 rounded-full border border-amber-200/70">
+                                <i class="fa-solid fa-circle-question"></i> Kuis Cepat
+                            </span>
+                            <span id="quizProgress" class="text-xs font-semibold text-slate-500">1 / 3</span>
+                        </div>
+
+                        <h3 id="quizQuestion" class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-5">
+                            Apa yang terjadi pada koneksi sinapsis saat kita rutin melatih suatu keterampilan baru?
+                        </h3>
+
+                        <div id="quizOptions" class="space-y-2.5">
+                            <!-- Filled by JS -->
+                        </div>
+
+                        <div id="quizFeedback" class="hidden mt-4 p-3.5 rounded-xl text-xs sm:text-sm font-medium leading-relaxed"></div>
+
+                        <div class="mt-5 flex justify-end">
+                            <button id="quizNextBtn" onclick="nextQuiz()" class="hidden inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 transition">
+                                Pertanyaan Berikutnya <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== COLLAPSIBLE SIDEBAR (DRAWER) ==================== -->
+    <div id="sidebarOverlay" onclick="toggleSidebar()" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity duration-300"></div>
+
+    <aside id="infoSidebar" class="fixed top-0 right-0 h-full w-full max-w-sm bg-white/95 backdrop-blur-xl shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col border-l border-slate-200">
+        <!-- Sidebar Header -->
+        <div class="p-5 border-b border-slate-200/80 flex items-center justify-between bg-gradient-to-r from-cyan-50/70 to-indigo-50/70">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-500 to-indigo-600 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-sm">Hal Terkait & Referensi</h3>
+                    <p class="text-[11px] text-slate-500">Glosarium, Tips & Panduan</p>
+                </div>
+            </div>
+            <button onclick="toggleSidebar()" aria-label="Tutup Sidebar" class="w-8 h-8 rounded-lg bg-white text-slate-500 hover:text-slate-800 hover:bg-slate-100 border border-slate-200 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Sidebar Scrollable Body -->
+        <div class="flex-1 overflow-y-auto p-5 space-y-6">
+            
+            <!-- 1. Glosarium Accordion -->
+            <div>
+                <h4 class="text-xs font-extrabold uppercase tracking-wider text-cyan-700 mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-spell-check"></i> Glosarium Istilah
+                </h4>
+                <div class="space-y-2">
+                    <div class="accordion-item active border border-slate-200 rounded-xl bg-slate-50/60 overflow-hidden">
+                        <button onclick="toggleAccordion(this)" class="w-full px-4 py-3 text-left flex items-center justify-between text-sm font-semibold text-slate-800">
+                            <span>Neuron</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-slate-400 accordion-icon transition-transform"></i>
+                        </button>
+                        <div class="accordion-content px-4 pb-3 text-xs text-slate-600 leading-relaxed">
+                            Sel saraf dasar pada otak yang berfungsi menerima, memproses, dan meneruskan informasi melalui sinyal listrik dan kimia.
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border border-slate-200 rounded-xl bg-slate-50/60 overflow-hidden">
+                        <button onclick="toggleAccordion(this)" class="w-full px-4 py-3 text-left flex items-center justify-between text-sm font-semibold text-slate-800">
+                            <span>Sinapsis</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-slate-400 accordion-icon transition-transform"></i>
+                        </button>
+                        <div class="accordion-content px-4 pb-3 text-xs text-slate-600 leading-relaxed">
+                            Titik sambungan atau celah komunikasi tempat satu neuron mengirimkan sinyal impuls ke neuron lainnya.
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border border-slate-200 rounded-xl bg-slate-50/60 overflow-hidden">
+                        <button onclick="toggleAccordion(this)" class="w-full px-4 py-3 text-left flex items-center justify-between text-sm font-semibold text-slate-800">
+                            <span>Mielin (Myelin)</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-slate-400 accordion-icon transition-transform"></i>
+                        </button>
+                        <div class="accordion-content px-4 pb-3 text-xs text-slate-600 leading-relaxed">
+                            Selubung lemak yang melapisi akson untuk mempercepat laju impuls listrik antar sel saraf.
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border border-slate-200 rounded-xl bg-slate-50/60 overflow-hidden">
+                        <button onclick="toggleAccordion(this)" class="w-full px-4 py-3 text-left flex items-center justify-between text-sm font-semibold text-slate-800">
+                            <span>Dendrit & Akson</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-slate-400 accordion-icon transition-transform"></i>
+                        </button>
+                        <div class="accordion-content px-4 pb-3 text-xs text-slate-600 leading-relaxed">
+                            <strong>Dendrit</strong> adalah cabang penerima sinyal masuk, sedangkan <strong>Akson</strong> adalah saluran panjang pengirim sinyal keluar.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Tips Meningkatkan Neuroplasticity -->
+            <div>
+                <h4 class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-leaf"></i> Tips Meningkatkan Plastisitas Otak
+                </h4>
+                <ul class="space-y-2.5 text-xs text-slate-600">
+                    <li class="flex items-start gap-2.5 bg-emerald-50/70 p-3 rounded-xl border border-emerald-100">
+                        <i class="fa-solid fa-bed text-emerald-600 mt-0.5"></i>
+                        <span><strong>Tidur Cukup (7–9 jam):</strong> Membantu konsolidasi memori dan pembersihan jalur saraf yang tidak efisien.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 bg-cyan-50/70 p-3 rounded-xl border border-cyan-100">
+                        <i class="fa-solid fa-person-running text-cyan-600 mt-0.5"></i>
+                        <span><strong>Olahraga Aerobik:</strong> Meningkatkan protein BDNF yang mendukung pertumbuhan neuron baru.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 bg-indigo-50/70 p-3 rounded-xl border border-indigo-100">
+                        <i class="fa-solid fa-music text-indigo-600 mt-0.5"></i>
+                        <span><strong>Belajar Hal Baru:</strong> Mempelajari bahasa asing atau instrumen musik merangsang jalur sinapsis baru.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 3. Panduan Singkat -->
+            <div class="bg-slate-900 text-slate-200 rounded-2xl p-4">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-gamepad"></i> Panduan Simulasi
+                </h4>
+                <p class="text-xs leading-relaxed text-slate-300">
+                    Sentuh atau klik di mana saja pada area kanvas gelap untuk memicu <em>action potential</em>. Semakin sering dua neuron aktif berdekatan, garis sinapsisnya akan berubah semakin terang dan tebal.
+                </p>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ==================== MODAL POP-UP MONETISASI ==================== -->
+    <div id="downloadModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/55 backdrop-blur-sm transition-opacity duration-300">
+        <div class="glass-strong rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-white relative transform transition-all scale-95 opacity-0" id="downloadModalBox">
+            
+            <!-- Close Button -->
+            <button onclick="closeDownloadModal()" aria-label="Tutup Modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Header Icon -->
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-cyan-500 to-indigo-600 text-white flex items-center justify-center text-2xl shadow-lg shadow-indigo-500/30 mb-4">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <!-- Title & Description -->
+            <h3 class="text-xl font-extrabold text-center text-slate-900 mb-2">
+                Dukung Pengembang & Unduh Kode Resource
+            </h3>
+            <p class="text-xs sm:text-sm text-center text-slate-600 leading-relaxed mb-6">
+                Terima kasih telah menggunakan <strong>NeuroPlast Lab</strong>! Dukung karya ini agar terus berkembang melalui tautan resmi di bawah, atau langsung unduh sebagai tamu secara gratis.
+            </p>
+
+            <!-- Official Payment Links -->
+            <div class="space-y-3 mb-5">
+                <a href="https://paypal.me/arielrcu" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between px-4 py-3.5 rounded-2xl bg-[#0070ba] hover:bg-[#005ea6] text-white font-semibold shadow-md shadow-blue-500/25 transition active:scale-[0.98]">
+                    <span class="flex items-center gap-3">
+                        <i class="fa-brands fa-paypal text-xl"></i>
+                        <span class="text-sm">Internasional • PayPal</span>
+                    </span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-80"></i>
+                </a>
+
+                <a href="https://trakteer.id/arielrcu" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between px-4 py-3.5 rounded-2xl bg-gradient-to-r from-[#be1e2d] to-[#e11d48] hover:brightness-110 text-white font-semibold shadow-md shadow-rose-500/25 transition active:scale-[0.98]">
+                    <span class="flex items-center gap-3">
+                        <i class="fa-solid fa-mug-hot text-lg"></i>
+                        <span class="text-sm">Lokal (QRIS / E-Wallet) • Trakteer</span>
+                    </span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-80"></i>
+                </a>
+            </div>
+
+            <!-- Divider -->
+            <div class="relative flex py-2 items-center mb-4">
+                <div class="flex-grow border-t border-slate-200"></div>
+                <span class="flex-shrink mx-3 text-[11px] font-medium text-slate-400 uppercase tracking-wider">Atau Akses Gratis</span>
+                <div class="flex-grow border-t border-slate-200"></div>
+            </div>
+
+            <!-- Download as Guest Button -->
+            <button onclick="downloadAsGuest()" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl text-sm font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300/80 active:scale-[0.98] transition">
+                <i class="fa-solid fa-file-arrow-down text-cyan-600"></i>
+                Download as Guest
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] hidden items-center gap-2.5 bg-slate-900 text-white text-xs sm:text-sm font-medium px-5 py-3 rounded-2xl shadow-2xl border border-slate-700 transition-all duration-300">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+        <span id="toastMsg">File kode sumber berhasil diunduh!</span>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="glass border-t border-slate-200/80 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-500 to-indigo-600 flex items-center justify-center text-white text-sm">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+                <p class="text-sm font-semibold text-slate-700">
+                    Oleh Ariel Usman &copy; Copyright 2026
+                </p>
+            </div>
+            <a href="https://instagram.com/arielrcun" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/80 hover:bg-gradient-to-r hover:from-pink-500 hover:to-orange-400 hover:text-white text-slate-700 border border-slate-200 hover:border-transparent text-sm font-semibold shadow-sm transition-all duration-300">
+                <i class="fa-brands fa-instagram text-lg text-pink-500 group-hover:text-white"></i>
+                <span>@arielrcun</span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // -----------------------------------------------------------
+        // 1. UI Navigation, Sidebar, Accordion & Modal Logic
+        // -----------------------------------------------------------
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuIcon = document.getElementById('mobileMenuIcon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenuIcon.classList.replace('fa-bars', 'fa-xmark');
+            } else {
+                closeMobileMenu();
+            }
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            mobileMenuIcon.classList.replace('fa-xmark', 'fa-bars');
+        }
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        // Sidebar Toggle
+        const infoSidebar = document.getElementById('infoSidebar');
+        const sidebarOverlay = document.getElementById('sidebarOverlay');
+        let sidebarOpen = false;
+
+        function toggleSidebar() {
+            sidebarOpen = !sidebarOpen;
+            if (sidebarOpen) {
+                sidebarOverlay.classList.remove('hidden');
+                setTimeout(() => sidebarOverlay.classList.remove('opacity-0'), 10);
+                infoSidebar.classList.remove('translate-x-full');
+            } else {
+                sidebarOverlay.classList.add('opacity-0');
+                infoSidebar.classList.add('translate-x-full');
+                setTimeout(() => sidebarOverlay.classList.add('hidden'), 300);
+            }
+        }
+
+        // Accordion
+        function toggleAccordion(btn) {
+            const item = btn.parentElement;
+            item.classList.toggle('active');
+        }
+
+        // Modal Pop-up Monetisasi
+        const downloadModal = document.getElementById('downloadModal');
+        const downloadModalBox = document.getElementById('downloadModalBox');
+
+        function openDownloadModal() {
+            downloadModal.classList.remove('hidden');
+            downloadModal.classList.add('flex');
+            setTimeout(() => {
+                downloadModalBox.classList.remove('scale-95', 'opacity-0');
+                downloadModalBox.classList.add('scale-100', 'opacity-100');
+            }, 15);
+        }
+
+        function closeDownloadModal() {
+            downloadModalBox.classList.remove('scale-100', 'opacity-100');
+            downloadModalBox.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                downloadModal.classList.add('hidden');
+                downloadModal.classList.remove('flex');
+            }, 250);
+        }
+
+        // Close modal when clicking outside box
+        downloadModal.addEventListener('click', (e) => {
+            if (e.target === downloadModal) closeDownloadModal();
+        });
+
+        // Toast Helper
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMsg').textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3500);
+        }
+
+        // Download as Guest (Downloads current full HTML source directly)
+        function downloadAsGuest() {
+            try {
+                const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+                const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'NeuroPlast-Lab-Simulasi-Neuroplasticity.html';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                closeDownloadModal();
+                showToast('Berhasil! File kode sumber HTML sedang diunduh.');
+            } catch (err) {
+                showToast('Maaf, terjadi kendala saat menyiapkan unduhan.');
+            }
+        }
+
+        // -----------------------------------------------------------
+        // 2. Hero Subtle Neural Background Canvas
+        // -----------------------------------------------------------
+        const heroCanvas = document.getElementById('heroBgCanvas');
+        const hCtx = heroCanvas.getContext('2d');
+        let hNodes = [];
+
+        function resizeHeroCanvas() {
+            heroCanvas.width = heroCanvas.parentElement.clientWidth;
+            heroCanvas.height = heroCanvas.parentElement.clientHeight;
+            hNodes = Array.from({ length: 28 }, () => ({
+                x: Math.random() * heroCanvas.width,
+                y: Math.random() * heroCanvas.height,
+                vx: (Math.random() - 0.5) * 0.45,
+                vy: (Math.random() - 0.5) * 0.45,
+                r: Math.random() * 2 + 1.5
+            }));
+        }
+
+        function animateHeroBg() {
+            hCtx.clearRect(0, 0, heroCanvas.width, heroCanvas.height);
+            for (let i = 0; i < hNodes.length; i++) {
+                const a = hNodes[i];
+                a.x += a.vx;
+                a.y += a.vy;
+                if (a.x < 0 || a.x > heroCanvas.width) a.vx *= -1;
+                if (a.y < 0 || a.y > heroCanvas.height) a.vy *= -1;
+
+                hCtx.beginPath();
+                hCtx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+                hCtx.fillStyle = 'rgba(6, 182, 212, 0.45)';
+                hCtx.fill();
+
+                for (let j = i + 1; j < hNodes.length; j++) {
+                    const b = hNodes[j];
+                    const d = Math.hypot(a.x - b.x, a.y - b.y);
+                    if (d < 130) {
+                        hCtx.beginPath();
+                        hCtx.moveTo(a.x, a.y);
+                        hCtx.lineTo(b.x, b.y);
+                        hCtx.strokeStyle = `rgba(99, 102, 241, ${(1 - d / 130) * 0.22})`;
+                        hCtx.lineWidth = 1;
+                        hCtx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animateHeroBg);
+        }
+
+        // -----------------------------------------------------------
+        // 3. Main Interactive Neuroplasticity Simulation Canvas
+        // -----------------------------------------------------------
+        const canvas = document.getElementById('neuroCanvas');
+        const ctx = canvas.getContext('2d');
+
+        let neurons = [];
+        let synapses = [];
+        let impulses = [];
+        let ripples = [];
+
+        let config = {
+            neuronCount: 24,
+            speed: 1.0,
+            autoStim: 40, // 0 - 100
+            decayRate: 0.00035,
+            modeName: 'Interaksi Bebas'
+        };
+
+        let lastAutoFire = 0;
+        let lastStatsUpdate = 0;
+        let isPointerDown = false;
+        let lastTouchedNeuron = null;
+
+        function resizeSimCanvas() {
+            const rect = canvas.parentElement.getBoundingClientRect();
+            canvas.width = rect.width;
+            canvas.height = rect.height;
+        }
+
+        function initNetwork(count = config.neuronCount) {
+            neurons = [];
+            synapses = [];
+            impulses = [];
+            ripples = [];
+
+            const pad = 42;
+            const w = Math.max(canvas.width - pad * 2, 100);
+            const h = Math.max(canvas.height - pad * 2, 100);
+
+            for (let i = 0; i < count; i++) {
+                neurons.push({
+                    id: i,
+                    x: pad + Math.random() * w,
+                    y: pad + Math.random() * h,
+                    vx: (Math.random() - 0.5) * 0.25,
+                    vy: (Math.random() - 0.5) * 0.25,
+                    baseRadius: 7 + Math.random() * 4,
+                    activation: 0,
+                    hue: Math.random() > 0.5 ? 190 : 238 // cyan or indigo
+                });
+            }
+
+            // Connect nearby neurons
+            const maxDist = Math.min(canvas.width, canvas.height) * 0.42;
+            for (let i = 0; i < neurons.length; i++) {
+                let connections = 0;
+                for (let j = i + 1; j < neurons.length; j++) {
+                    const d = Math.hypot(neurons[i].x - neurons[j].x, neurons[i].y - neurons[j].y);
+                    if (d < maxDist && connections < 4) {
+                        synapses.push({
+                            a: neurons[i],
+                            b: neurons[j],
+                            weight: 0.22 + Math.random() * 0.28, // 0.05 to 1.0
+                            flash: 0
+                        });
+                        connections++;
+                    }
+                }
+            }
+            updateStats();
+        }
+
+        function fireNeuron(neuron, intensity = 1) {
+            neuron.activation = Math.min(1, neuron.activation + intensity);
+            ripples.push({
+                x: neuron.x,
+                y: neuron.y,
+                r: neuron.baseRadius,
+                maxR: neuron.baseRadius + 34,
+                alpha: 0.7,
+                hue: neuron.hue
+            });
+
+            // Send action potential impulses along connected synapses
+            synapses.forEach(s => {
+                if (s.a === neuron || s.b === neuron) {
+                    const target = s.a === neuron ? s.b : s.a;
+                    // Hebbian Learning: Strengthen synapse on fire
+                    s.weight = Math.min(1.0, s.weight + 0.08);
+                    s.flash = 1.0;
+
+                    impulses.push({
+                        from: neuron,
+                        to: target,
+                        synapse: s,
+                        progress: 0,
+                        speed: (0.015 + s.weight * 0.018) * config.speed
+                    });
+                }
+            });
+        }
+
+        function applyScenario(mode) {
+            const badgeText = document.getElementById('modeBadgeText');
+            if (mode === 'learn') {
+                config.decayRate = 0.00025;
+                config.modeName = 'Belajar Skill Baru';
+                badgeText.textContent = 'Mode: Belajar Skill Baru';
+                // Add a few brand new random connections
+                for (let k = 0; k < 4; k++) {
+                    const a = neurons[Math.floor(Math.random() * neurons.length)];
+                    const b = neurons[Math.floor(Math.random() * neurons.length)];
+                    if (a && b && a !== b && !synapses.some(s => (s.a === a && s.b === b) || (s.a === b && s.b === a))) {
+                        synapses.push({ a, b, weight: 0.35, flash: 1 });
+                    }
+                }
+                for (let i = 0; i < 4; i++) {
+                    fireNeuron(neurons[Math.floor(Math.random() * neurons.length)]);
+                }
+                showToast('Jalur saraf baru terbentuk! Terus latih agar semakin kuat.');
+            } else if (mode === 'practice') {
+                config.decayRate = 0.0001;
+                config.modeName = 'Latihan Rutin (Mielinisasi)';
+                badgeText.textContent = 'Mode: Latihan Rutin';
+                synapses.forEach(s => {
+                    s.weight = Math.min(1.0, s.weight + 0.18);
+                    s.flash = 0.8;
+                });
+                const starter = neurons.slice(0, Math.min(6, neurons.length));
+                starter.forEach(n => fireNeuron(n));
+                showToast('Sinapsis dipertebal! Sinyal kini merambat lebih cepat.');
+            } else if (mode === 'stress') {
+                config.decayRate = 0.0012;
+                config.modeName = 'Stres / Kurang Tidur';
+                badgeText.textContent = 'Mode: Stres / Kurang Tidur';
+                synapses.forEach(s => {
+                    s.weight = Math.max(0.08, s.weight - 0.25);
+                });
+                showToast('Koneksi melemah akibat stres & kurang tidur.');
+            } else if (mode === 'reset') {
+                config.decayRate = 0.00035;
+                config.modeName = 'Interaksi Bebas';
+                badgeText.textContent = 'Mode: Interaksi Bebas';
+                initNetwork(config.neuronCount);
+                showToast('Jaringan saraf telah di-reset ke kondisi awal.');
+            }
+            updateStats();
+        }
+
+        function updateStats() {
+            const activeSynapses = synapses.filter(s => s.weight > 0.12).length;
+            const avgWeight = synapses.length
+                ? Math.round((synapses.reduce((acc, s) => acc + s.weight, 0) / synapses.length) * 100)
+                : 0;
+
+            document.getElementById('statSynapses').textContent = activeSynapses;
+            document.getElementById('statStrength').textContent = avgWeight + '%';
+
+            const statusEl = document.getElementById('statStatus');
+            const iconWrap = document.getElementById('statStatusIconWrap');
+            if (avgWeight >= 70) {
+                statusEl.textContent = 'Super Plastis (Tinggi)';
+                statusEl.className = 'text-sm sm:text-base font-extrabold text-cyan-600';
+                iconWrap.className = 'w-11 h-11 rounded-xl bg-cyan-100 text-cyan-600 flex items-center justify-center text-lg shrink-0';
+            } else if (avgWeight >= 40) {
+                statusEl.textContent = 'Adaptif Optimal';
+                statusEl.className = 'text-sm sm:text-base font-extrabold text-emerald-600';
+                iconWrap.className = 'w-11 h-11 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-lg shrink-0';
+            } else {
+                statusEl.textContent = 'Rentan Pemangkasan';
+                statusEl.className = 'text-sm sm:text-base font-extrabold text-amber-600';
+                iconWrap.className = 'w-11 h-11 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-lg shrink-0';
+            }
+        }
+
+        function drawSimulation(timestamp) {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Auto stimulation
+            if (config.autoStim > 0 && neurons.length > 0) {
+                const interval = Math.max(350, 2600 - config.autoStim * 21);
+                if (timestamp - lastAutoFire > interval) {
+                    lastAutoFire = timestamp;
+                    const randomNeuron = neurons[Math.floor(Math.random() * neurons.length)];
+                    fireNeuron(randomNeuron, 0.8);
+                }
+            }
+
+            // Update & draw synapses
+            synapses.forEach(s => {
+                s.weight = Math.max(0.06, s.weight - config.decayRate);
+                s.flash = Math.max(0, s.flash - 0.025);
+
+                const lineW = 0.8 + s.weight * 4.2;
+                const alpha = 0.14 + s.weight * 0.55 + s.flash * 0.3;
+
+                ctx.beginPath();
+                ctx.moveTo(s.a.x, s.a.y);
+                ctx.lineTo(s.b.x, s.b.y);
+                ctx.strokeStyle = s.flash > 0.2
+                    ? `rgba(34, 211, 238, ${Math.min(1, alpha)})`
+                    : `rgba(129, 140, 248, ${Math.min(0.85, alpha)})`;
+                ctx.lineWidth = lineW;
+                ctx.lineCap = 'round';
+                ctx.stroke();
+            });
+
+            // Update & draw impulses (action potential)
+            for (let i = impulses.length - 1; i >= 0; i--) {
+                const imp = impulses[i];
+                imp.progress += imp.speed;
+                if (imp.progress >= 1) {
+                    imp.to.activation = Math.min(1, imp.to.activation + 0.55);
+                    impulses.splice(i, 1);
+                    continue;
+                }
+                const x = imp.from.x + (imp.to.x - imp.from.x) * imp.progress;
+                const y = imp.from.y + (imp.to.y - imp.from.y) * imp.progress;
+
+                const glow = ctx.createRadialGradient(x, y, 0, x, y, 10);
+                glow.addColorStop(0, 'rgba(255, 255, 255, 1)');
+                glow.addColorStop(0.4, 'rgba(6, 182, 212, 0.9)');
+                glow.addColorStop(1, 'rgba(99, 102, 241, 0)');
+
+                ctx.beginPath();
+                ctx.arc(x, y, 10, 0, Math.PI * 2);
+                ctx.fillStyle = glow;
+                ctx.fill();
+            }
+
+            // Update & draw ripples
+            for (let i = ripples.length - 1; i >= 0; i--) {
+                const r = ripples[i];
+                r.r += 1.4;
+                r.alpha -= 0.025;
+                if (r.alpha <= 0) {
+                    ripples.splice(i, 1);
+                    continue;
+                }
+                ctx.beginPath();
+                ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2);
+                ctx.strokeStyle = `hsla(${r.hue}, 90%, 65%, ${r.alpha})`;
+                ctx.lineWidth = 2;
+                ctx.stroke();
+            }
+
+            // Update & draw neurons
+            neurons.forEach(n => {
+                // Gentle floating movement
+                n.x += n.vx;
+                n.y += n.vy;
+                if (n.x < 28 || n.x > canvas.width - 28) n.vx *= -1;
+                if (n.y < 28 || n.y > canvas.height - 28) n.vy *= -1;
+
+                n.activation = Math.max(0, n.activation - 0.018);
+
+                const radius = n.baseRadius + n.activation * 4;
+                // Outer aura
+                const aura = ctx.createRadialGradient(n.x, n.y, radius * 0.4, n.x, n.y, radius * 2.6);
+                aura.addColorStop(0, `hsla(${n.hue}, 95%, 65%, ${0.4 + n.activation * 0.45})`);
+                aura.addColorStop(1, `hsla(${n.hue}, 95%, 55%, 0)`);
+                ctx.beginPath();
+                ctx.arc(n.x, n.y, radius * 2.6, 0, Math.PI * 2);
+                ctx.fillStyle = aura;
+                ctx.fill();
+
+                // Core soma
+                ctx.beginPath();
+                ctx.arc(n.x, n.y, radius, 0, Math.PI * 2);
+                ctx.fillStyle = n.activation > 0.3 ? '#e0f2fe' : `hsl(${n.hue}, 85%, 60%)`;
+                ctx.fill();
+                ctx.strokeStyle = '#ffffff';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+            });
+
+            if (timestamp - lastStatsUpdate > 400) {
+                lastStatsUpdate = timestamp;
+                updateStats();
+            }
+
+            requestAnimationFrame(drawSimulation);
+        }
+
+        // Pointer / Touch Interactions on Canvas
+        function getCanvasPos(e) {
+            const rect = canvas.getBoundingClientRect();
+            const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+            const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+            return { x: clientX - rect.left, y: clientY - rect.top };
+        }
+
+        function handleInteract(e) {
+            const pos = getCanvasPos(e);
+            let nearest = null;
+            let minDist = 65;
+
+            neurons.forEach(n => {
+                const d = Math.hypot(n.x - pos.x, n.y - pos.y);
+                if (d < minDist) {
+                    minDist = d;
+                    nearest = n;
+                }
+            });
+
+            if (nearest) {
+                fireNeuron(nearest, 1);
+                // If user drags between two neurons, create or strengthen direct synapse!
+                if (lastTouchedNeuron && lastTouchedNeuron !== nearest) {
+                    const existing = synapses.find(s =>
+                        (s.a === lastTouchedNeuron && s.b === nearest) ||
+                        (s.a === nearest && s.b === lastTouchedNeuron)
+                    );
+                    if (existing) {
+                        existing.weight = Math.min(1, existing.weight + 0.16);
+                        existing.flash = 1;
+                    } else {
+                        synapses.push({ a: lastTouchedNeuron, b: nearest, weight: 0.45, flash: 1 });
+                    }
+                }
+                lastTouchedNeuron = nearest;
+            }
+        }
+
+        canvas.addEventListener('mousedown', (e) => { isPointerDown = true; handleInteract(e); });
+        canvas.addEventListener('mousemove', (e) => { if (isPointerDown) handleInteract(e); });
+        window.addEventListener('mouseup', () => { isPointerDown = false; lastTouchedNeuron = null; });
+
+        canvas.addEventListener('touchstart', (e) => { isPointerDown = true; handleInteract(e); }, { passive: true });
+        canvas.addEventListener('touchmove', (e) => { if (isPointerDown) handleInteract(e); }, { passive: true });
+        window.addEventListener('touchend', () => { isPointerDown = false; lastTouchedNeuron = null; });
+
+        // Slider Controls
+        document.getElementById('speedSlider').addEventListener('input', (e) => {
+            config.speed = parseFloat(e.target.value);
+            document.getElementById('speedVal').textContent = config.speed.toFixed(1) + 'x';
+        });
+
+        document.getElementById('neuronSlider').addEventListener('input', (e) => {
+            config.neuronCount = parseInt(e.target.value, 10);
+            document.getElementById('neuronVal').textContent = config.neuronCount;
+            initNetwork(config.neuronCount);
+        });
+
+        document.getElementById('stimSlider').addEventListener('input', (e) => {
+            config.autoStim = parseInt(e.target.value, 10);
+            const label = config.autoStim === 0 ? 'Mati' : config.autoStim <= 30 ? 'Rendah' : config.autoStim <= 70 ? 'Sedang' : 'Tinggi';
+            document.getElementById('stimVal').textContent = label;
+        });
+
+        // -----------------------------------------------------------
+        // 4. Interactive Mini Quiz
+        // -----------------------------------------------------------
+        const quizData = [
+            {
+                q: "Apa yang terjadi pada koneksi sinapsis saat kita rutin melatih suatu keterampilan baru?",
+                options: [
+                    "Koneksi sinapsis menjadi semakin lemah dan terputus",
+                    "Koneksi sinapsis menebal dan sinyal berjalan lebih cepat",
+                    "Tidak ada perubahan pada struktur otak dewasa"
+                ],
+                answer: 1,
+                exp: "Benar! Melalui Long-Term Potentiation & mielinisasi, latihan rutin memperkuat dan mempercepat jalur sinapsis."
+            },
+            {
+                q: "Apa makna dari prinsip terkenal Hebbian Learning: 'Neurons that fire together, wire together'?",
+                options: [
+                    "Neuron yang aktif bersamaan akan saling memperkuat koneksi",
+                    "Neuron hanya bekerja saat kita sedang tidur",
+                    "Otak tidak dapat membuat koneksi baru setelah usia 20 tahun"
+                ],
+                answer: 0,
+                exp: "Tepat sekali! Aktivasi berulang antara dua neuron secara bersamaan akan membangun ikatan sinaptik yang lebih kuat."
+            },
+            {
+                q: "Kebiasaan manakah yang paling efektif membantu proses Synaptic Pruning dan konsolidasi memori?",
+                options: [
+                    "Begadang setiap malam dengan stres tinggi",
+                    "Tidur yang cukup (7–9 jam) secara teratur",
+                    "Menghindari mempelajari hal baru sama sekali"
+                ],
+                answer: 1,
+                exp: "Benar! Saat tidur nyenyak, otak membersihkan koneksi yang kurang penting dan mengokohkan memori baru."
+            }
+        ];
+
+        let currentQuiz = 0;
+
+        function renderQuiz() {
+            const item = quizData[currentQuiz];
+            document.getElementById('quizProgress').textContent = `${currentQuiz + 1} / ${quizData.length}`;
+            document.getElementById('quizQuestion').textContent = item.q;
+            const optsEl = document.getElementById('quizOptions');
+            const fbEl = document.getElementById('quizFeedback');
+            const nextBtn = document.getElementById('quizNextBtn');
+
+            optsEl.innerHTML = '';
+            fbEl.classList.add('hidden');
+            nextBtn.classList.add('hidden');
+
+            item.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.className = 'w-full text-left px-4 py-3 rounded-xl text-xs sm:text-sm font-medium bg-white/85 hover:bg-cyan-50 border border-slate-200 hover:border-cyan-300 text-slate-700 transition';
+                btn.textContent = opt;
+                btn.onclick = () => selectQuizAnswer(idx, btn);
+                optsEl.appendChild(btn);
+            });
+        }
+
+        function selectQuizAnswer(idx, clickedBtn) {
+            const item = quizData[currentQuiz];
+            const buttons = document.getElementById('quizOptions').querySelectorAll('button');
+            buttons.forEach(b => b.disabled = true);
+
+            const fbEl = document.getElementById('quizFeedback');
+            fbEl.classList.remove('hidden');
+
+            if (idx === item.answer) {
+                clickedBtn.className = 'w-full text-left px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-emerald-50 border-2 border-emerald-500 text-emerald-800';
+                fbEl.className = 'mt-4 p-3.5 rounded-xl text-xs sm:text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200';
+                fbEl.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> ${item.exp}`;
+            } else {
+                clickedBtn.className = 'w-full text-left px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-rose-50 border-2 border-rose-400 text-rose-800';
+                buttons[item.answer].className = 'w-full text-left px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-emerald-50 border-2 border-emerald-500 text-emerald-800';
+                fbEl.className = 'mt-4 p-3.5 rounded-xl text-xs sm:text-sm font-medium bg-amber-50 text-amber-800 border border-amber-200';
+                fbEl.innerHTML = `<i class="fa-solid fa-circle-info text-amber-600 mr-1.5"></i> ${item.exp}`;
+            }
+
+            const nextBtn = document.getElementById('quizNextBtn');
+            nextBtn.classList.remove('hidden');
+            nextBtn.innerHTML = currentQuiz < quizData.length - 1
+                ? 'Pertanyaan Berikutnya <i class="fa-solid fa-arrow-right"></i>'
+                : 'Ulangi Kuis <i class="fa-solid fa-rotate-right"></i>';
+        }
+
+        function nextQuiz() {
+            currentQuiz = (currentQuiz + 1) % quizData.length;
+            renderQuiz();
+        }
+
+        // -----------------------------------------------------------
+        // 5. Initialize on Window Load & Resize
+        // -----------------------------------------------------------
+        window.addEventListener('resize', () => {
+            resizeHeroCanvas();
+            resizeSimCanvas();
+        });
+
+        window.onload = function () {
+            resizeHeroCanvas();
+            animateHeroBg();
+            resizeSimCanvas();
+            initNetwork(config.neuronCount);
+            renderQuiz();
+            requestAnimationFrame(drawSimulation);
+        };
+    </script>
+</body>
+</html>
