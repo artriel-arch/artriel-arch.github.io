@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Primary Meta Tags -->
+    <title>OSLab Sim — Visual Simulator Instalasi Sistem Operasi Interaktif</title>
+    <meta name="title" content="OSLab Sim — Visual Simulator Instalasi Sistem Operasi Interaktif">
+    <meta name="description" content="Belajar cara install sistem operasi Windows 11, Ubuntu Linux, dan Arch secara visual dan aman tanpa risiko merusak komputer. Simulator BIOS/UEFI, partisi disk GPT/MBR, dan bootloader interaktif untuk Android, iPad, dan Desktop.">
+    <meta name="keywords" content="simulator instalasi os, belajar install windows, belajar install linux ubuntu, simulator bios uefi, partisi disk gpt mbr, visual simulator sistem operasi, oslab sim, ariel usman">
+    <meta name="author" content="Ariel Usman">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://oslabsim.example.com/simulator-instalasi-sistem-operasi.html">
+    <meta name="theme-color" content="#2563eb">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://oslabsim.example.com/simulator-instalasi-sistem-operasi.html">
+    <meta property="og:title" content="OSLab Sim — Visual Simulator Instalasi Sistem Operasi">
+    <meta property="og:description" content="Simulasi interaktif instalasi OS (BIOS/UEFI, Partisi SSD 256GB, Live Terminal) yang aman dan responsif untuk HP, iPad, dan PC.">
+    <meta property="og:image" content="https://placehold.co/1200x630/e0f2fe/1e3a8a?text=OSLab+Sim+%7C+Simulator+Instalasi+OS">
+
+    <!-- Twitter Card -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://oslabsim.example.com/simulator-instalasi-sistem-operasi.html">
+    <meta property="twitter:title" content="OSLab Sim — Visual Simulator Instalasi Sistem Operasi">
+    <meta property="twitter:description" content="Pelajari instalasi Windows, Ubuntu, dan Linux secara interaktif tanpa risiko.">
+    <meta property="twitter:image" content="https://placehold.co/1200x630/e0f2fe/1e3a8a?text=OSLab+Sim+%7C+Simulator+Instalasi+OS">
+
+    <!-- Favicon SVG Data-URI Modern -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='14' y='16' width='36' height='26' rx='4' fill='none' stroke='white' stroke-width='4'/%3E%3Cpath d='M24 48h16M32 42v6' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M25 27l5 5 9-9' fill='none' stroke='%2334d399' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+    <!-- JSON-LD Structured Data (Schema.org WebApplication) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "OSLab Sim - Visual Simulator Instalasi Sistem Operasi",
+      "url": "https://oslabsim.example.com/simulator-instalasi-sistem-operasi.html",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Android, iOS, iPadOS, Windows, Linux, macOS",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "IDR"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Ariel Usman",
+        "sameAs": "https://instagram.com/arielrcun"
+      },
+      "description": "Aplikasi web interaktif untuk mempelajari proses instalasi sistem operasi mulai dari pengaturan BIOS/UEFI, manajemen partisi disk GPT/MBR, hingga konfigurasi bootloader secara aman."
+    }
+    </script>
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" xintegrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        brandBlue: '#2563eb',
+                        brandCyan: '#06b6d4',
+                        brandViolet: '#7c3aed',
+                        brandEmerald: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Glassmorphism & Animations -->
+    <style>
+        body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #f3e8ff 50%, #f8fafc 100%);
+            background-attachment: fixed;
+            color: #0f172a;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            box-shadow: 0 10px 30px -10px rgba(37, 99, 235, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.04);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.78);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.9);
+        }
+        .blob-bg {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.6;
+            pointer-events: none;
+        }
+        /* Custom scrollbar for terminal */
+        .terminal-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .terminal-scroll::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        .terminal-scroll::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased overflow-x-hidden selection:bg-blue-200 selection:text-blue-900">
+
+    <!-- Decorative Ambient Blobs -->
+    <div class="blob-bg bg-sky-300 w-72 h-72 md:w-96 md:h-96 top-0 -left-20"></div>
+    <div class="blob-bg bg-purple-300 w-72 h-72 md:w-96 md:h-96 top-1/3 -right-24"></div>
+    <div class="blob-bg bg-cyan-200 w-64 h-64 bottom-10 left-1/4"></div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="sticky top-0 z-40 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Kiri: Logo & Nama Project -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brandBlue to-brandViolet flex items-center justify-center text-white shadow-md shadow-blue-500/25 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-desktop text-lg"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-lg tracking-tight text-slate-900 leading-none">OSLab <span class="text-brandBlue">Sim</span></span>
+                        <span class="text-[11px] font-medium text-slate-500 hidden sm:inline">Visual OS Installer</span>
+                    </div>
+                </a>
+
+                <!-- Kanan: Menu Navigasi (Desktop) + Toggle Sidebar & Tombol Unduh -->
+                <nav class="flex items-center gap-2 sm:gap-4 md:gap-6">
+                    <div class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+                        <a href="#beranda" class="hover:text-brandBlue transition-colors">Beranda</a>
+                        <a href="#simulator" class="hover:text-brandBlue transition-colors">Simulator</a>
+                        <a href="#fitur" class="hover:text-brandBlue transition-colors">Fitur</a>
+                        <a href="#panduan" class="hover:text-brandBlue transition-colors">Panduan</a>
+                    </div>
+
+                    <!-- Tombol Toggle Sidebar (Mobile/Tablet) -->
+                    <button id="openSidebarBtn" type="button" aria-label="Buka Modul Sidebar" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl bg-white/80 hover:bg-white text-slate-700 border border-slate-200 shadow-sm transition-all">
+                        <i class="fa-solid fa-bars-staggered text-base"></i>
+                    </button>
+
+                    <!-- Tombol Utama Monetisasi -->
+                    <button type="button" onclick="openDownloadModal()" class="inline-flex items-center gap-2 px-3.5 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-brandBlue to-brandViolet hover:from-blue-700 hover:to-violet-700 text-white text-xs sm:text-sm font-bold shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 active:scale-95 transition-all">
+                        <i class="fa-solid fa-cloud-arrow-down"></i>
+                        <span class="hidden sm:inline">Unduh Kode Resource</span>
+                        <span class="sm:hidden">Unduh Kode</span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION (GLASSMORPH) ==================== -->
+    <section id="beranda" class="pt-10 pb-12 sm:pt-16 sm:pb-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="glass-card rounded-3xl p-6 sm:p-10 lg:p-14 relative overflow-hidden">
+                <!-- Subtle grid pattern overlay -->
+                <div class="absolute inset-0 bg-[radial-gradient(#2563eb_0.75px,transparent_0.75px)] [background-size:20px_20px] opacity-[0.06] pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+                    <!-- Kolom Kiri: Teks & CTA -->
+                    <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50/90 border border-blue-200/80 text-brandBlue text-xs font-bold uppercase tracking-wider">
+                            <span class="w-2 h-2 rounded-full bg-brandEmerald animate-pulse"></span>
+                            Edukasi Interaktif v2.0 • 100% Aman
+                        </div>
+
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.15]">
+                            Visual Simulator <span class="text-transparent bg-clip-text bg-gradient-to-r from-brandBlue via-brandCyan to-brandViolet">Instalasi Sistem Operasi</span>
+                        </h1>
+
+                        <p class="text-sm sm:text-base lg:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                            Pelajari tahapan <strong>pengaturan BIOS/UEFI</strong>, pembuatan <strong>bootable USB</strong>, manajemen <strong>partisi disk GPT/MBR</strong>, hingga instalasi Windows 11 &amp; Linux secara langsung di browser tanpa risiko merusak perangkat asli Anda.
+                        </p>
+
+                        <!-- Action Buttons -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+                            <a href="#simulator" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm shadow-xl shadow-slate-900/20 active:scale-95 transition-all">
+                                <i class="fa-solid fa-play text-brandCyan"></i>
+                                Mulai Simulasi Sekarang
+                            </a>
+                            <button type="button" onclick="openDownloadModal()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-white/85 hover:bg-white text-brandBlue font-bold text-sm border border-blue-200 shadow-md hover:shadow-lg active:scale-95 transition-all">
+                                <i class="fa-solid fa-code"></i>
+                                Unduh Kode Resource
+                            </button>
+                        </div>
+
+                        <!-- Device Badges -->
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-3 text-xs font-semibold text-slate-600">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/70 border border-white"><i class="fa-brands fa-android text-emerald-500 text-sm"></i> Android</span>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/70 border border-white"><i class="fa-brands fa-apple text-slate-800 text-sm"></i> iPad</span>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/70 border border-white"><i class="fa-brands fa-windows text-blue-600 text-sm"></i> Windows</span>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/70 border border-white"><i class="fa-brands fa-linux text-amber-600 text-sm"></i> Linux</span>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Kanan: Preview Visual Mini VM -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-slate-900 rounded-2xl p-3 shadow-2xl border border-slate-700/80 transform lg:rotate-1 hover:rotate-0 transition-transform duration-500">
+                            <div class="flex items-center justify-between px-2 pb-2.5 border-b border-slate-800">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                </div>
+                                <span class="text-[11px] font-mono text-slate-400">UEFI Boot • Virtual SSD 256GB</span>
+                            </div>
+                            <div class="p-4 font-mono text-xs space-y-2 text-emerald-400">
+                                <p class="text-sky-400">$ oslab-sim --check-env</p>
+                                <p class="text-slate-300">[OK] Firmware: UEFI x86_64 v2.8</p>
+                                <p class="text-slate-300">[OK] Storage : NVMe SSD 256 GB (GPT)</p>
+                                <p class="text-slate-300">[OK] Media   : USB Bootable Ready</p>
+                                <div class="mt-3 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px]">
+                                    <span class="text-amber-300">Status: Siap Simulasi</span>
+                                    <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300">SAFE MODE</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MAIN LAYOUT (SIMULATOR + SIDEBAR) ==================== -->
+    <main id="simulator" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="flex flex-col lg:flex-row gap-6 lg:gap-8 items-start">
+
+            <!-- AREA UTAMA: SIMULATOR INTERAKTIF -->
+            <div class="w-full lg:flex-1 min-w-0 space-y-8">
+
+                <!-- Step Indicator Header -->
+                <div class="glass-card rounded-2xl p-4 sm:p-5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                        <h2 class="text-lg sm:text-xl font-bold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-microchip text-brandBlue"></i>
+                            Jendela Simulator Instalasi OS
+                        </h2>
+                        <span id="stepBadge" class="inline-flex items-center self-start sm:self-auto px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-brandBlue">
+                            Tahap 1 dari 5
+                        </span>
+                    </div>
+
+                    <!-- Progress Steps Bar -->
+                    <div class="grid grid-cols-5 gap-1.5 sm:gap-2">
+                        <button onclick="goToStep(1)" class="step-dot h-2.5 rounded-full bg-brandBlue transition-all" title="Tahap 1: Boot Menu"></button>
+                        <button onclick="goToStep(2)" class="step-dot h-2.5 rounded-full bg-slate-200 transition-all" title="Tahap 2: Pilih OS"></button>
+                        <button onclick="goToStep(3)" class="step-dot h-2.5 rounded-full bg-slate-200 transition-all" title="Tahap 3: Partisi Disk"></button>
+                        <button onclick="goToStep(4)" class="step-dot h-2.5 rounded-full bg-slate-200 transition-all" title="Tahap 4: Instalasi Live"></button>
+                        <button onclick="goToStep(5)" class="step-dot h-2.5 rounded-full bg-slate-200 transition-all" title="Tahap 5: Selesai"></button>
+                    </div>
+                </div>
+
+                <!-- VIRTUAL MONITOR WINDOW -->
+                <div class="rounded-3xl bg-slate-900 p-2.5 sm:p-4 shadow-2xl border border-slate-700/80">
+                    <!-- Monitor Top Bar -->
+                    <div class="flex items-center justify-between px-3 py-2 bg-slate-800/90 rounded-t-2xl border-b border-slate-700 text-slate-300 text-xs font-mono">
+                        <div class="flex items-center gap-2">
+                            <div class="flex gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                            </div>
+                            <span class="ml-2 hidden sm:inline text-slate-400">OSLab-VM • 1920x1080 • Virtual NVMe 256GB</span>
+                        </div>
+                        <button onclick="resetSimulator()" class="hover:text-white flex items-center gap-1.5 transition-colors">
+                            <i class="fa-solid fa-rotate-right"></i> Reset
+                        </button>
+                    </div>
+
+                    <!-- Virtual Screen Viewport -->
+                    <div id="vmScreen" class="min-h-[380px] sm:min-h-[430px] bg-slate-950 rounded-b-2xl p-5 sm:p-8 text-slate-100 flex flex-col justify-between relative overflow-hidden">
+
+                        <!-- ===== TAHAP 1: BOOT MENU & UEFI ===== -->
+                        <div id="step1" class="step-panel space-y-6">
+                            <div class="border-b border-blue-500/40 pb-3 flex items-center justify-between font-mono">
+                                <div>
+                                    <p class="text-blue-400 font-bold text-sm sm:text-base">UEFI BOOT MANAGER v2.8</p>
+                                    <p class="text-slate-400 text-xs">Pilih media bootable untuk memulai instalasi sistem operasi</p>
+                                </div>
+                                <i class="fa-solid fa-memory text-blue-500 text-2xl hidden sm:block"></i>
+                            </div>
+
+                            <div class="space-y-3 font-mono text-sm">
+                                <button type="button" onclick="selectBootMedia('usb')" id="boot-usb" class="boot-opt w-full text-left p-4 rounded-xl border border-slate-700 bg-slate-900 hover:border-blue-500 hover:bg-slate-800/80 transition-all flex items-center justify-between gap-4">
+                                    <div class="flex items-center gap-3.5">
+                                        <i class="fa-brands fa-usb text-xl text-cyan-400"></i>
+                                        <div>
+                                            <div class="font-bold text-white">UEFI: USB Flashdisk (SanDisk 32GB)</div>
+                                            <div class="text-xs text-slate-400">Berisi ISO Installer Bootable (Direkomendasikan)</div>
+                                        </div>
+                                    </div>
+                                    <i class="fa-solid fa-check-circle text-emerald-400 text-lg hidden check-icon"></i>
+                                </button>
+
+                                <button type="button" onclick="selectBootMedia('dvd')" id="boot-dvd" class="boot-opt w-full text-left p-4 rounded-xl border border-slate-700 bg-slate-900 hover:border-blue-500 hover:bg-slate-800/80 transition-all flex items-center justify-between gap-4">
+                                    <div class="flex items-center gap-3.5">
+                                        <i class="fa-solid fa-compact-disc text-xl text-purple-400"></i>
+                                        <div>
+                                            <div class="font-bold text-white">SATA ODD: Virtual DVD-ROM Drive</div>
+                                            <div class="text-xs text-slate-400">Media instalasi optik standar</div>
+                                        </div>
+                                    </div>
+                                    <i class="fa-solid fa-check-circle text-emerald-400 text-lg hidden check-icon"></i>
+                                </button>
+
+                                <button type="button" onclick="selectBootMedia('hdd')" id="boot-hdd" class="boot-opt w-full text-left p-4 rounded-xl border border-slate-700 bg-slate-900 hover:border-rose-500 hover:bg-slate-800/80 transition-all flex items-center justify-between gap-4">
+                                    <div class="flex items-center gap-3.5">
+                                        <i class="fa-solid fa-hard-drive text-xl text-slate-400"></i>
+                                        <div>
+                                            <div class="font-bold text-white">NVMe SSD 256GB (Kosong / No OS)</div>
+                                            <div class="text-xs text-slate-400">Tidak ada sistem operasi terdeteksi</div>
+                                        </div>
+                                    </div>
+                                    <i class="fa-solid fa-check-circle text-emerald-400 text-lg hidden check-icon"></i>
+                                </button>
+                            </div>
+
+                            <div id="bootErrorMsg" class="hidden p-3 rounded-xl bg-rose-500/15 border border-rose-500/40 text-rose-300 text-xs font-mono">
+                                <i class="fa-solid fa-triangle-exclamation mr-1.5"></i> Error: "No bootable device found." Silakan pilih USB Flashdisk atau DVD-ROM!
+                            </div>
+
+                            <div class="flex justify-end pt-2">
+                                <button type="button" onclick="nextFromStep1()" class="px-6 py-2.5 rounded-xl bg-brandBlue hover:bg-blue-600 text-white font-bold text-sm transition-all flex items-center gap-2">
+                                    Boot Sekarang <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- ===== TAHAP 2: PILIH SISTEM OPERASI ===== -->
+                        <div id="step2" class="step-panel hidden space-y-6">
+                            <div>
+                                <h3 class="text-lg sm:text-xl font-bold text-white">Pilih Sistem Operasi yang Akan Diinstal</h3>
+                                <p class="text-xs sm:text-sm text-slate-400">Setiap OS memiliki karakteristik dan kebutuhan ruang disk yang berbeda.</p>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <!-- Windows 11 -->
+                                <button type="button" onclick="selectOS('win11')" id="os-win11" class="os-opt text-left p-5 rounded-2xl border border-slate-700 bg-slate-900 hover:border-blue-500 transition-all space-y-3">
+                                    <div class="w-11 h-11 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center text-2xl">
+                                        <i class="fa-brands fa-windows"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-white">Windows 11 Pro</h4>
+                                        <p class="text-xs text-slate-400 mt-1">Antarmuka modern, kompatibilitas software &amp; game luas.</p>
+                                    </div>
+                                    <div class="text-[11px] font-mono text-cyan-400 pt-2 border-t border-slate-800">
+                                        Min Root: 64 GB • NTFS
+                                    </div>
+                                </button>
+
+                                <!-- Ubuntu -->
+                                <button type="button" onclick="selectOS('ubuntu')" id="os-ubuntu" class="os-opt text-left p-5 rounded-2xl border border-slate-700 bg-slate-900 hover:border-orange-500 transition-all space-y-3">
+                                    <div class="w-11 h-11 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center text-2xl">
+                                        <i class="fa-brands fa-ubuntu"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-white">Ubuntu 24.04 LTS</h4>
+                                        <p class="text-xs text-slate-400 mt-1">Linux ramah pemula, stabil, cocok untuk coding &amp; harian.</p>
+                                    </div>
+                                    <div class="text-[11px] font-mono text-orange-300 pt-2 border-t border-slate-800">
+                                        Min Root: 25 GB • ext4
+                                    </div>
+                                </button>
+
+                                <!-- Arch Linux -->
+                                <button type="button" onclick="selectOS('arch')" id="os-arch" class="os-opt text-left p-5 rounded-2xl border border-slate-700 bg-slate-900 hover:border-cyan-500 transition-all space-y-3">
+                                    <div class="w-11 h-11 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-2xl">
+                                        <i class="fa-brands fa-linux"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-white">Arch Minimal</h4>
+                                        <p class="text-xs text-slate-400 mt-1">Sangat ringan, kontrol penuh lewat terminal untuk mahir.</p>
+                                    </div>
+                                    <div class="text-[11px] font-mono text-emerald-400 pt-2 border-t border-slate-800">
+                                        Min Root: 10 GB • ext4
+                                    </div>
+                                </button>
+                            </div>
+
+                            <div class="flex items-center justify-between pt-2">
+                                <button type="button" onclick="goToStep(1)" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm font-semibold transition-all">
+                                    <i class="fa-solid fa-arrow-left mr-1.5"></i> Kembali
+                                </button>
+                                <button type="button" onclick="goToStep(3)" class="px-6 py-2.5 rounded-xl bg-brandBlue hover:bg-blue-600 text-white font-bold text-sm transition-all flex items-center gap-2">
+                                    Lanjut ke Partisi <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- ===== TAHAP 3: MANAJEMEN PARTISI DISK ===== -->
+                        <div id="step3" class="step-panel hidden space-y-5">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <div>
+                                    <h3 class="text-lg sm:text-xl font-bold text-white">Manajemen Partisi SSD 256 GB (GPT)</h3>
+                                    <p class="text-xs text-slate-400">Buat minimal partisi <span class="text-cyan-300 font-mono">EFI</span> dan <span class="text-emerald-300 font-mono">OS Root</span> sebelum menginstal.</p>
+                                </div>
+                                <span id="selectedOsBadge" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs font-mono text-cyan-300 self-start sm:self-auto">
+                                    OS: Ubuntu 24.04 LTS
+                                </span>
+                            </div>
+
+                            <!-- Visualisasi Bar Kapasitas SSD 256GB -->
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs font-mono text-slate-400">
+                                    <span>Kapasitas Terpakai: <strong id="usedDiskText" class="text-white">0 GB</strong> / 256 GB</span>
+                                    <span>Sisa Unallocated: <strong id="freeDiskText" class="text-emerald-400">256 GB</strong></span>
+                                </div>
+                                <div id="diskBar" class="w-full h-10 rounded-xl bg-slate-800 border border-slate-700 overflow-hidden flex transition-all">
+                                    <div class="w-full h-full flex items-center justify-center text-xs font-mono text-slate-500">
+                                        Unallocated Space (256 GB)
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tombol Aksi Tambah Partisi -->
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                                <button type="button" onclick="addPartition('EFI', 1, 'bg-cyan-500', 'FAT32')" class="p-3 rounded-xl bg-slate-900 border border-cyan-500/40 hover:bg-cyan-500/10 text-left transition-all">
+                                    <div class="text-xs font-bold text-cyan-300">+ Partisi EFI System</div>
+                                    <div class="text-[11px] font-mono text-slate-400">1 GB • FAT32 (Wajib UEFI)</div>
+                                </button>
+                                <button type="button" onclick="addPartition('SWAP', 8, 'bg-violet-500', 'Linux Swap / System')" class="p-3 rounded-xl bg-slate-900 border border-violet-500/40 hover:bg-violet-500/10 text-left transition-all">
+                                    <div class="text-xs font-bold text-violet-300">+ Swap / Recovery</div>
+                                    <div class="text-[11px] font-mono text-slate-400">8 GB • Virtual Memory</div>
+                                </button>
+                                <button type="button" onclick="addPartition('ROOT', 120, 'bg-emerald-500', 'OS Root')" class="p-3 rounded-xl bg-slate-900 border border-emerald-500/40 hover:bg-emerald-500/10 text-left transition-all">
+                                    <div class="text-xs font-bold text-emerald-300">+ Partisi OS Root (/)</div>
+                                    <div class="text-[11px] font-mono text-slate-400">120 GB • Utama Sistem</div>
+                                </button>
+                            </div>
+
+                            <!-- Daftar Partisi Aktif -->
+                            <div id="partitionList" class="space-y-2 max-h-36 overflow-y-auto terminal-scroll pr-1">
+                                <p class="text-xs font-mono text-slate-500 italic">Belum ada partisi yang dibuat. Klik tombol di atas atau gunakan "Auto Partisi".</p>
+                            </div>
+
+                            <div id="partitionWarning" class="hidden p-3 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-300 text-xs font-mono"></div>
+
+                            <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+                                <div class="flex gap-2">
+                                    <button type="button" onclick="goToStep(2)" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm font-semibold transition-all">
+                                        <i class="fa-solid fa-arrow-left mr-1"></i> Kembali
+                                    </button>
+                                    <button type="button" onclick="autoPartition()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-cyan-500/30 text-sm font-semibold transition-all">
+                                        <i class="fa-solid fa-wand-magic-sparkles mr-1"></i> Auto Partisi
+                                    </button>
+                                    <button type="button" onclick="clearPartitions()" class="px-3 py-2.5 rounded-xl bg-slate-800 hover:bg-rose-900/40 text-rose-400 text-sm transition-all" title="Hapus semua partisi">
+                                        <i class="fa-solid fa-trash"></i>
+                                    </button>
+                                </div>
+                                <button type="button" onclick="startInstallation()" class="px-6 py-2.5 rounded-xl bg-brandEmerald hover:bg-emerald-600 text-slate-950 font-extrabold text-sm transition-all flex items-center gap-2 shadow-lg shadow-emerald-500/20">
+                                    Mulai Instalasi <i class="fa-solid fa-bolt"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- ===== TAHAP 4: PROSES INSTALASI LIVE ===== -->
+                        <div id="step4" class="step-panel hidden space-y-5 font-mono">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h3 class="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+                                        <i class="fa-solid fa-spinner fa-spin text-cyan-400"></i>
+                                        Menginstal <span id="installingOsName">Sistem Operasi</span>...
+                                    </h3>
+                                    <p id="installStatusText" class="text-xs text-slate-400 mt-0.5">Mempersiapkan lingkungan instalasi...</p>
+                                </div>
+                                <span id="installPercent" class="text-2xl font-bold text-emerald-400">0%</span>
+                            </div>
+
+                            <!-- Progress Bar -->
+                            <div class="w-full h-3.5 rounded-full bg-slate-800 overflow-hidden border border-slate-700">
+                                <div id="installProgressBar" class="h-full w-0 bg-gradient-to-r from-brandBlue via-brandCyan to-brandEmerald transition-all duration-300"></div>
+                            </div>
+
+                            <!-- Live Terminal Log -->
+                            <div id="terminalLog" class="h-56 sm:h-64 rounded-xl bg-black/80 border border-slate-800 p-4 text-xs text-emerald-400 overflow-y-auto terminal-scroll space-y-1.5">
+                                <p class="text-slate-500"># OSLab-Sim Installer Log Started</p>
+                            </div>
+                        </div>
+
+                        <!-- ===== TAHAP 5: SELESAI & DESKTOP PREVIEW ===== -->
+                        <div id="step5" class="step-panel hidden flex-1 flex flex-col items-center justify-center text-center py-6 space-y-6">
+                            <div class="w-20 h-20 rounded-3xl bg-gradient-to-br from-emerald-400 to-cyan-500 flex items-center justify-center text-slate-950 text-4xl shadow-2xl shadow-emerald-500/30 animate-bounce">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div class="space-y-2 max-w-md">
+                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white">Instalasi Berhasil!</h3>
+                                <p class="text-sm text-slate-300">
+                                    Selamat! <strong id="finishedOsName" class="text-cyan-300">Ubuntu 24.04 LTS</strong> telah berhasil diinstal pada SSD 256GB (GPT) lengkap dengan bootloader UEFI.
+                                </p>
+                            </div>
+                            <!-- Mini Desktop Preview Badge -->
+                            <div class="flex flex-wrap justify-center gap-2 text-xs font-mono">
+                                <span class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-emerald-400"><i class="fa-solid fa-shield-halved mr-1"></i> UEFI Bootloader OK</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-cyan-400"><i class="fa-solid fa-hard-drive mr-1"></i> Partisi GPT Valid</span>
+                            </div>
+                            <div class="flex flex-wrap justify-center gap-3 pt-2">
+                                <button type="button" onclick="resetSimulator()" class="px-6 py-3 rounded-xl bg-brandBlue hover:bg-blue-600 text-white font-bold text-sm transition-all flex items-center gap-2">
+                                    <i class="fa-solid fa-rotate-right"></i> Ulangi Simulasi
+                                </button>
+                                <button type="button" onclick="openDownloadModal()" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-sm transition-all flex items-center gap-2">
+                                    <i class="fa-solid fa-download"></i> Unduh Kode Resource
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ==================== FITUR & KEUNGGULAN ==================== -->
+                <section id="fitur" class="pt-4 space-y-5">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Keunggulan OSLab Sim</h2>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="glass-card rounded-2xl p-5 flex gap-4 hover:-translate-y-0.5 transition-transform">
+                            <div class="w-12 h-12 shrink-0 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-shield-check"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Aman 100% Tanpa Risiko</h3>
+                                <p class="text-sm text-slate-600 mt-1">Salah format partisi atau boot order tidak akan merusak data maupun hard disk asli perangkat Anda.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card rounded-2xl p-5 flex gap-4 hover:-translate-y-0.5 transition-transform">
+                            <div class="w-12 h-12 shrink-0 rounded-xl bg-blue-100 text-brandBlue flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Responsif Multi-Perangkat</h3>
+                                <p class="text-sm text-slate-600 mt-1">Didesain nyaman digunakan di layar HP Android, Tablet iPad, hingga Desktop Windows &amp; Linux.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card rounded-2xl p-5 flex gap-4 hover:-translate-y-0.5 transition-transform">
+                            <div class="w-12 h-12 shrink-0 rounded-xl bg-violet-100 text-brandViolet flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Mode Edukasi Step-by-Step</h3>
+                                <p class="text-sm text-slate-600 mt-1">Alur terstruktur dari UEFI Boot Menu, pemilihan OS, partisi SSD 256GB, hingga terminal instalasi live.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card rounded-2xl p-5 flex gap-4 hover:-translate-y-0.5 transition-transform">
+                            <div class="w-12 h-12 shrink-0 rounded-xl bg-cyan-100 text-cyan-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Ringan &amp; Cepat</h3>
+                                <p class="text-sm text-slate-600 mt-1">Berjalan langsung di browser menggunakan HTML, Tailwind CSS, dan JavaScript tanpa perlu unduh ISO bergiga-giga.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ==================== SIDEBAR TERKAIT (DESKTOP STICKY / MOBILE DRAWER) ==================== -->
+            <div id="sidebarOverlay" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-40 hidden lg:hidden"></div>
+
+            <aside id="panduan" class="fixed top-0 right-0 h-full w-80 max-w-[88vw] z-50 translate-x-full lg:translate-x-0 lg:static lg:h-auto lg:w-80 lg:shrink-0 transition-transform duration-300 ease-out overflow-y-auto p-4 lg:p-0 bg-slate-50/95 lg:bg-transparent backdrop-blur-xl lg:backdrop-blur-none shadow-2xl lg:shadow-none">
+                <div class="space-y-4">
+                    <!-- Header Mobile Drawer -->
+                    <div class="flex items-center justify-between lg:hidden pb-2 border-b border-slate-200">
+                        <span class="font-bold text-slate-900 flex items-center gap-2"><i class="fa-solid fa-book-open text-brandBlue"></i> Modul Terkait</span>
+                        <button id="closeSidebarBtn" type="button" class="p-2 rounded-lg hover:bg-slate-200 text-slate-600">
+                            <i class="fa-solid fa-xmark text-lg"></i>
+                        </button>
+                    </div>
+
+                    <!-- Progress Belajar Widget -->
+                    <div class="glass-card rounded-2xl p-5 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-chart-line text-brandEmerald"></i> Progress Belajar
+                            </h3>
+                            <span id="sidebarProgressText" class="text-xs font-extrabold text-brandBlue">20%</span>
+                        </div>
+                        <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+                            <div id="sidebarProgressBar" class="h-full w-1/5 bg-gradient-to-r from-brandBlue to-brandEmerald transition-all duration-500"></div>
+                        </div>
+                        <p class="text-xs text-slate-500">Selesaikan ke-5 tahap simulator untuk mencapai 100% penguasaan materi.</p>
+                    </div>
+
+                    <!-- Accordion Modul Edukasi -->
+                    <div class="glass-card rounded-2xl p-4 space-y-2">
+                        <h3 class="font-bold text-slate-900 text-sm px-1 pb-2 border-b border-slate-200/70">Panduan Cepat Instalasi OS</h3>
+
+                        <!-- Modul 1 -->
+                        <details class="group rounded-xl bg-white/70 border border-white p-3" open>
+                            <summary class="font-semibold text-xs text-slate-800 cursor-pointer flex items-center justify-between list-none">
+                                <span><i class="fa-solid fa-microchip text-brandBlue mr-2"></i>1. BIOS/UEFI &amp; Boot Order</span>
+                                <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                Ubah urutan booting agar komputer membaca <strong>USB Flashdisk</strong> lebih dulu sebelum SSD/HDD utama.
+                            </p>
+                        </details>
+
+                        <!-- Modul 2 -->
+                        <details class="group rounded-xl bg-white/70 border border-white p-3">
+                            <summary class="font-semibold text-xs text-slate-800 cursor-pointer flex items-center justify-between list-none">
+                                <span><i class="fa-solid fa-database text-brandViolet mr-2"></i>2. Tabel Partisi (GPT vs MBR)</span>
+                                <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                <strong>GPT</strong> digunakan untuk sistem modern (UEFI) dan mendukung disk &gt;2TB. <strong>MBR</strong> untuk PC lama (Legacy BIOS).
+                            </p>
+                        </details>
+
+                        <!-- Modul 3 -->
+                        <details class="group rounded-xl bg-white/70 border border-white p-3">
+                            <summary class="font-semibold text-xs text-slate-800 cursor-pointer flex items-center justify-between list-none">
+                                <span><i class="fa-brands fa-linux text-orange-500 mr-2"></i>3. Pilihan Sistem Operasi</span>
+                                <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                Gunakan <strong>Ubuntu</strong> untuk kemudahan, <strong>Windows 11</strong> untuk ekosistem aplikasi luas, atau <strong>Arch</strong> untuk performa minimal.
+                            </p>
+                        </details>
+
+                        <!-- Modul 4 -->
+                        <details class="group rounded-xl bg-white/70 border border-white p-3">
+                            <summary class="font-semibold text-xs text-slate-800 cursor-pointer flex items-center justify-between list-none">
+                                <span><i class="fa-solid fa-keyboard text-cyan-600 mr-2"></i>4. Cheat Sheet Tombol BIOS</span>
+                                <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <ul class="text-xs text-slate-600 mt-2 space-y-1 font-mono">
+                                <li>• Lenovo/Acer : F2 / F12</li>
+                                <li>• Asus        : F2 / Esc</li>
+                                <li>• HP          : F10 / F9</li>
+                                <li>• Dell        : F2 / F12</li>
+                            </ul>
+                        </details>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- ==================== MODAL POP-UP MONETISASI ==================== -->
+    <div id="downloadModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-md">
+        <div class="glass-card bg-white/95 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative border border-white transform transition-all scale-95 opacity-0" id="downloadModalBox">
+            <button type="button" onclick="closeDownloadModal()" aria-label="Tutup Modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="text-center space-y-3 mb-6">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-brandBlue to-brandViolet text-white flex items-center justify-center text-2xl shadow-lg shadow-blue-500/25">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <h3 class="text-xl font-extrabold text-slate-900">Unduh Kode Resource</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Dukung pengembang agar terus berkarya membuat media belajar IT gratis &amp; interaktif!
+                </p>
+            </div>
+
+            <!-- Tautan Pembayaran Resmi -->
+            <div class="space-y-3">
+                <a href="https://paypal.me/arielrcu" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-2xl bg-[#0070ba] hover:bg-[#005ea6] text-white font-bold text-sm flex items-center justify-center gap-2.5 shadow-md transition-all active:scale-95">
+                    <i class="fa-brands fa-paypal text-lg"></i>
+                    <span>Internasional: PayPal</span>
+                </a>
+                <a href="https://trakteer.id/arielrcu" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-2xl bg-[#be1e2d] hover:bg-[#a01926] text-white font-bold text-sm flex items-center justify-center gap-2.5 shadow-md transition-all active:scale-95">
+                    <i class="fa-solid fa-mug-hot text-lg"></i>
+                    <span>Lokal (QRIS / E-Wallet): Trakteer</span>
+                </a>
+            </div>
+
+            <div class="relative my-5 text-center">
+                <div class="absolute inset-0 flex items-center"><div class="w-full border-t border-slate-200"></div></div>
+                <span class="relative px-3 bg-white text-xs font-medium text-slate-400">atau akses gratis langsung</span>
+            </div>
+
+            <!-- Tombol Download as Guest -->
+            <button type="button" onclick="downloadAsGuest()" class="w-full py-3 px-4 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-download"></i>
+                Download as Guest
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-5 py-3.5 rounded-2xl bg-slate-900 text-white text-sm font-semibold shadow-2xl border border-slate-700 flex items-center gap-3">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+        <span id="toastMsg">File berhasil diunduh!</span>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="glass-nav border-t border-white/80 py-6 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-600">
+            <p class="font-medium">Oleh <strong class="text-slate-900">Ariel Usman</strong> Copyright 2026</p>
+            <a href="https://instagram.com/arielrcun" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 hover:bg-white border border-slate-200 text-slate-800 font-semibold transition-all hover:text-pink-600 shadow-sm">
+                <i class="fa-brands fa-instagram text-lg text-pink-500"></i>
+                @arielrcun
+            </a>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
+    <script>
+        // ===== State Aplikasi =====
+        const state = {
+            currentStep: 1,
+            bootMedia: 'usb',
+            selectedOS: 'ubuntu',
+            osNames: {
+                win11: 'Windows 11 Pro',
+                ubuntu: 'Ubuntu 24.04 LTS',
+                arch: 'Arch Minimal'
+            },
+            diskTotal: 256,
+            partitions: [],
+            installTimer: null
+        };
+
+        // ===== Navigasi Tahap Simulator =====
+        function goToStep(step) {
+            state.currentStep = step;
+            document.querySelectorAll('.step-panel').forEach(el => el.classList.add('hidden'));
+            const activePanel = document.getElementById(`step${step}`);
+            if (activePanel) activePanel.classList.remove('hidden');
+
+            // Update Badge & Progress Bar
+            document.getElementById('stepBadge').textContent = `Tahap ${step} dari 5`;
+            const pct = step * 20;
+            document.getElementById('sidebarProgressText').textContent = `${pct}%`;
+            document.getElementById('sidebarProgressBar').style.width = `${pct}%`;
+
+            // Update Step Dots
+            const dots = document.querySelectorAll('.step-dot');
+            dots.forEach((dot, idx) => {
+                if (idx < step) {
+                    dot.classList.remove('bg-slate-200');
+                    dot.classList.add('bg-brandBlue');
+                } else {
+                    dot.classList.remove('bg-brandBlue');
+                    dot.classList.add('bg-slate-200');
+                }
+            });
+
+            if (step === 3) {
+                document.getElementById('selectedOsBadge').textContent = `OS: ${state.osNames[state.selectedOS]}`;
+            }
+        }
+
+        // ===== Tahap 1: Boot Menu =====
+        function selectBootMedia(media) {
+            state.bootMedia = media;
+            document.querySelectorAll('.boot-opt').forEach(btn => {
+                btn.classList.remove('border-blue-500', 'bg-slate-800/90');
+                btn.querySelector('.check-icon').classList.add('hidden');
+            });
+            const active = document.getElementById(`boot-${media}`);
+            active.classList.add('border-blue-500', 'bg-slate-800/90');
+            active.querySelector('.check-icon').classList.remove('hidden');
+            document.getElementById('bootErrorMsg').classList.add('hidden');
+        }
+
+        function nextFromStep1() {
+            if (state.bootMedia === 'hdd') {
+                document.getElementById('bootErrorMsg').classList.remove('hidden');
+                return;
+            }
+            goToStep(2);
+        }
+
+        // ===== Tahap 2: Pilih OS =====
+        function selectOS(osKey) {
+            state.selectedOS = osKey;
+            document.querySelectorAll('.os-opt').forEach(btn => {
+                btn.classList.remove('ring-2', 'ring-brandBlue', 'bg-slate-800');
+            });
+            const active = document.getElementById(`os-${osKey}`);
+            active.classList.add('ring-2', 'ring-brandBlue', 'bg-slate-800');
+        }
+
+        // ===== Tahap 3: Manajemen Partisi Disk =====
+        function getUsedDisk() {
+            return state.partitions.reduce((sum, p) => sum + p.size, 0);
+        }
+
+        function addPartition(type, size, colorClass, fs) {
+            const warn = document.getElementById('partitionWarning');
+            warn.classList.add('hidden');
+
+            if (state.partitions.some(p => p.type === type)) {
+                warn.textContent = `Partisi ${type} sudah ada. Anda cukup membuat 1 partisi ${type}.`;
+                warn.classList.remove('hidden');
+                return;
+            }
+            if (getUsedDisk() + size > state.diskTotal) {
+                warn.textContent = 'Kapasitas SSD tidak mencukupi!';
+                warn.classList.remove('hidden');
+                return;
+            }
+            state.partitions.push({ type, size, colorClass, fs });
+            renderPartitions();
+        }
+
+        function autoPartition() {
+            state.partitions = [
+                { type: 'EFI', size: 1, colorClass: 'bg-cyan-500', fs: 'FAT32' },
+                { type: 'SWAP', size: 8, colorClass: 'bg-violet-500', fs: 'Virtual Memory' },
+                { type: 'ROOT', size: 120, colorClass: 'bg-emerald-500', fs: state.selectedOS === 'win11' ? 'NTFS' : 'ext4' }
+            ];
+            document.getElementById('partitionWarning').classList.add('hidden');
+            renderPartitions();
+        }
+
+        function clearPartitions() {
+            state.partitions = [];
+            renderPartitions();
+        }
+
+        function renderPartitions() {
+            const used = getUsedDisk();
+            const free = state.diskTotal - used;
+            document.getElementById('usedDiskText').textContent = `${used} GB`;
+            document.getElementById('freeDiskText').textContent = `${free} GB`;
+
+            const bar = document.getElementById('diskBar');
+            const list = document.getElementById('partitionList');
+
+            if (state.partitions.length === 0) {
+                bar.innerHTML = `<div class="w-full h-full flex items-center justify-center text-xs font-mono text-slate-500">Unallocated Space (256 GB)</div>`;
+                list.innerHTML = `<p class="text-xs font-mono text-slate-500 italic">Belum ada partisi yang dibuat. Klik tombol di atas atau gunakan "Auto Partisi".</p>`;
+                return;
+            }
+
+            bar.innerHTML = state.partitions.map(p => {
+                const widthPct = Math.max((p.size / state.diskTotal) * 100, 4);
+                return `<div style="width:${widthPct}%" class="${p.colorClass} h-full border-r border-slate-900/40 flex items-center justify-center text-[10px] font-bold text-slate-950 truncate px-1" title="${p.type} ${p.size}GB">${p.size >= 8 ? p.type : ''}</div>`;
+            }).join('') + (free > 0 ? `<div style="width:${(free / state.diskTotal) * 100}%" class="h-full flex items-center justify-center text-[10px] font-mono text-slate-400 truncate px-1">Free</div>` : '');
+
+            list.innerHTML = state.partitions.map(p => `
+                <div class="flex items-center justify-between px-3 py-2 rounded-lg bg-slate-900 border border-slate-800 text-xs font-mono">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full ${p.colorClass}"></span>
+                        <span class="font-bold text-white">${p.type}</span>
+                        <span class="text-slate-400">(${p.fs})</span>
+                    </div>
+                    <span class="text-slate-200 font-semibold">${p.size} GB</span>
+                </div>
+            `).join('');
+        }
+
+        // ===== Tahap 4: Instalasi Live =====
+        function startInstallation() {
+            const hasEfi = state.partitions.some(p => p.type === 'EFI');
+            const hasRoot = state.partitions.some(p => p.type === 'ROOT');
+            const warn = document.getElementById('partitionWarning');
+
+            if (!hasEfi || !hasRoot) {
+                warn.textContent = 'Wajib membuat minimal partisi EFI dan OS Root (/). Atau klik tombol "Auto Partisi".';
+                warn.classList.remove('hidden');
+                return;
+            }
+
+            goToStep(4);
+            const osName = state.osNames[state.selectedOS];
+            document.getElementById('installingOsName').textContent = osName;
+            document.getElementById('finishedOsName').textContent = osName;
+
+            const logs = [
+                `[INFO] Memverifikasi tabel partisi GPT pada /dev/nvme0n1...`,
+                `[OK] Memformat partisi EFI (FAT32)...`,
+                `[OK] Memformat partisi Root (${state.selectedOS === 'win11' ? 'NTFS' : 'ext4'})...`,
+                `[COPY] Menyalin file sistem inti ${osName}...`,
+                `[CONF] Mengonfigurasi kernel & driver perangkat keras...`,
+                `[BOOT] Memasang UEFI Bootloader...`,
+                `[DONE] Membersihkan file sementara & menyelesaikan instalasi!`
+            ];
+
+            const terminal = document.getElementById('terminalLog');
+            const progressBar = document.getElementById('installProgressBar');
+            const percentText = document.getElementById('installPercent');
+            const statusText = document.getElementById('installStatusText');
+
+            terminal.innerHTML = `<p class="text-slate-500"># Memulai instalasi ${osName}</p>`;
+            let progress = 0;
+            let logIndex = 0;
+
+            clearInterval(state.installTimer);
+            state.installTimer = setInterval(() => {
+                progress += Math.floor(Math.random() * 14) + 10;
+                if (progress > 100) progress = 100;
+
+                progressBar.style.width = `${progress}%`;
+                percentText.textContent = `${progress}%`;
+
+                if (logIndex < logs.length) {
+                    const p = document.createElement('p');
+                    p.textContent = logs[logIndex];
+                    terminal.appendChild(p);
+                    statusText.textContent = logs[logIndex].replace(/\[.*?\]\s*/, '');
+                    terminal.scrollTop = terminal.scrollHeight;
+                    logIndex++;
+                }
+
+                if (progress >= 100) {
+                    clearInterval(state.installTimer);
+                    setTimeout(() => goToStep(5), 700);
+                }
+            }, 550);
+        }
+
+        function resetSimulator() {
+            clearInterval(state.installTimer);
+            state.partitions = [];
+            renderPartitions();
+            selectBootMedia('usb');
+            selectOS('ubuntu');
+            goToStep(1);
+        }
+
+        // ===== Sidebar Drawer (Mobile/Tablet) =====
+        const sidebar = document.getElementById('panduan');
+        const overlay = document.getElementById('sidebarOverlay');
+
+        function toggleSidebar(show) {
+            if (show) {
+                sidebar.classList.remove('translate-x-full');
+                overlay.classList.remove('hidden');
+            } else {
+                sidebar.classList.add('translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+        document.getElementById('openSidebarBtn').addEventListener('click', () => toggleSidebar(true));
+        document.getElementById('closeSidebarBtn').addEventListener('click', () => toggleSidebar(false));
+        overlay.addEventListener('click', () => toggleSidebar(false));
+
+        // ===== Modal Monetisasi =====
+        const modal = document.getElementById('downloadModal');
+        const modalBox = document.getElementById('downloadModalBox');
+
+        function openDownloadModal() {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+                modalBox.classList.remove('scale-95', 'opacity-0');
+                modalBox.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        function closeDownloadModal() {
+            modalBox.classList.remove('scale-100', 'opacity-100');
+            modalBox.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 200);
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeDownloadModal();
+        });
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMsg').textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        function downloadAsGuest() {
+            closeDownloadModal();
+            // Trigger unduhan file kode HTML saat ini
+            const blob = new Blob([document.documentElement.outerHTML], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'simulator-instalasi-sistem-operasi.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast('Unduhan gratis dimulai! Terima kasih telah menggunakan OSLab Sim.');
+        }
+
+        // Inisialisasi awal saat halaman dimuat
+        window.onload = function () {
+            selectBootMedia('usb');
+            selectOS('ubuntu');
+            goToStep(1);
+        };
+    </script>
+</body>
+</html>
